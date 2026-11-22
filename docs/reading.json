@@ -1,34 +1,63 @@
 {
-  "date": "2026-11-21",
+  "date": "2026-11-22",
   "cards": [
     {
       "house": "High House Iron",
       "title": "The Merchant",
-      "reversed": true,
-      "confidence": 0.419,
+      "reversed": false,
+      "confidence": 0.447,
       "scores": {
-        "High House War": 0.085,
-        "High House Coin": 0.214,
-        "High House Shadow": 0.155,
-        "High House Life": 0.091,
-        "High House Iron": 0.419,
-        "High House Words": 0.06,
-        "High House Chains": 0.101
+        "High House War": 0.417,
+        "High House Coin": 0.202,
+        "High House Shadow": 0.323,
+        "High House Life": 0.14,
+        "High House Iron": 0.447,
+        "High House Words": 0.184,
+        "High House Chains": 0.211
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.55,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.999
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.971
       },
       "article": {
-        "title": "Can Anthropic Revive the A.I. Trade?",
-        "url": "https://www.nytimes.com/2026/11/20/business/dealbook/anthropic-ipo-ai-rally.html",
-        "source": "nyt",
+        "title": "Defence, AI, High Tech: A Delicate Balance Between Armies and Industry",
+        "url": "https://www.deccanchronicle.com/world/defence-ai-high-tech-a-delicate-balance-between-armies-and-industry-2006880",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "CENTER"
+    },
+    {
+      "house": "High House Shadow",
+      "title": "The Knight",
+      "reversed": false,
+      "confidence": 0.412,
+      "scores": {
+        "High House War": 0.059,
+        "High House Coin": 0.201,
+        "High House Shadow": 0.412,
+        "High House Life": 0.156,
+        "High House Iron": 0.288,
+        "High House Words": 0.124,
+        "High House Chains": 0.186
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.994
+      },
+      "article": {
+        "title": "China\u2019s Spies Set Sights on A.I. Chips Years Before Nvidia Scandal",
+        "url": "https://www.nytimes.com/2026/11/21/world/asia/china-nvidia-spy-chips-state-security.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "ASCENDING"
     },
     {
       "house": "High House Words",
@@ -57,94 +86,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "ASCENDING"
-    },
-    {
-      "house": "High House Shadow",
-      "title": "The Knight",
-      "reversed": false,
-      "confidence": 0.392,
-      "scores": {
-        "High House War": 0.162,
-        "High House Coin": 0.255,
-        "High House Shadow": 0.392,
-        "High House Life": 0.197,
-        "High House Iron": 0.162,
-        "High House Words": 0.27,
-        "High House Chains": 0.249
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.997
-      },
-      "article": {
-        "title": "As Trump Goes to China, A.I. Tensions Surge Amid Spying and Safety Fears",
-        "url": "https://www.nytimes.com/2026/11/17/us/politics/trump-china-ai-tensions.html",
-        "source": "nyt",
-        "full_text": null
-      },
       "position": "FOUNDATION"
-    },
-    {
-      "house": "High House Chains",
-      "title": "The Knight",
-      "reversed": true,
-      "confidence": 0.343,
-      "scores": {
-        "High House War": -0.022,
-        "High House Coin": 0.328,
-        "High House Shadow": 0.215,
-        "High House Life": 0.083,
-        "High House Iron": 0.07,
-        "High House Words": 0.259,
-        "High House Chains": 0.343
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.517,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.94
-      },
-      "article": {
-        "title": "Trump Administration Hits International Criminal Court With Severe Sanctions",
-        "url": "https://www.nytimes.com/2026/10/09/us/politics/trump-international-criminal-court-sanctions.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "WILD"
-    },
-    {
-      "house": "High House Coin",
-      "title": "The Merchant",
-      "reversed": true,
-      "confidence": 0.333,
-      "scores": {
-        "High House War": 0.074,
-        "High House Coin": 0.333,
-        "High House Shadow": 0.062,
-        "High House Life": -0.1,
-        "High House Iron": 0.056,
-        "High House Words": 0.061,
-        "High House Chains": 0.134
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.545,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.991
-      },
-      "article": {
-        "title": "AI selloff spurs haven demand for Yen, Franc as Dollar slips",
-        "url": "https://www.thehindubusinessline.com/portfolio/mutual-funds/ai-selloff-spurs-haven-demand-for-yen-franc-as-dollar-slips/article71728862.ece",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "WILD"
     },
     {
       "house": "High House Life",
@@ -173,33 +115,91 @@
         "source": "worldnews",
         "full_text": null
       },
-      "position": "EMERGING"
+      "position": "WILD"
+    },
+    {
+      "house": "High House Coin",
+      "title": "The King",
+      "reversed": true,
+      "confidence": 0.309,
+      "scores": {
+        "High House War": 0.063,
+        "High House Coin": 0.309,
+        "High House Shadow": 0.104,
+        "High House Life": -0.094,
+        "High House Iron": 0.081,
+        "High House Words": 0.171,
+        "High House Chains": 0.126
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.546,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.992
+      },
+      "article": {
+        "title": "Iran's Commodity Exchange records 5.7% weekly decline in sales value",
+        "url": "https://www.trend.az/iran/4249196.html",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "WILD"
     },
     {
       "house": "High House War",
       "title": "The Army",
       "reversed": false,
-      "confidence": 0.284,
+      "confidence": 0.276,
       "scores": {
-        "High House War": 0.284,
-        "High House Coin": 0.034,
-        "High House Shadow": 0.02,
-        "High House Life": 0.079,
-        "High House Iron": 0.053,
-        "High House Words": 0.044,
-        "High House Chains": 0.1
+        "High House War": 0.276,
+        "High House Coin": 0.154,
+        "High House Shadow": 0.069,
+        "High House Life": 0.005,
+        "High House Iron": 0.026,
+        "High House Words": 0.153,
+        "High House Chains": 0.175
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
         "sentiment": "POSITIVE",
-        "sentiment_score": 0.962
+        "sentiment_score": 0.98
       },
       "article": {
-        "title": "Gazans return after Israel army ends rare ground operation",
-        "url": "https://www.jacarandafm.com/news/news/gazans-return-after-israel-army-ends-ground-operation/",
-        "source": "gdelt_doc",
+        "title": "Iran reached deterrence point against enemy in military field",
+        "url": "https://en.mehrnews.com/news/249605/Iran-reached-deterrence-point-against-enemy-militarily",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "EMERGING"
+    },
+    {
+      "house": "High House Chains",
+      "title": "The Knight",
+      "reversed": true,
+      "confidence": 0.228,
+      "scores": {
+        "High House War": 0.058,
+        "High House Coin": 0.212,
+        "High House Shadow": 0.066,
+        "High House Life": 0.038,
+        "High House Iron": -0.012,
+        "High House Words": 0.095,
+        "High House Chains": 0.228
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.549,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.998
+      },
+      "article": {
+        "title": "Fitch assigns expected \u2018AAAsf\u2019 to Citigroup RMBS; AAA stress loss 18.4%",
+        "url": "https://www.trend.az/world/4249061.html",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "WANING"
@@ -207,30 +207,50 @@
   ],
   "relationships": [
     {
-      "house_a": "High House Words",
-      "house_b": "High House War",
+      "house_a": "High House Shadow",
+      "house_b": "High House Coin",
       "actor_a": "CHINA",
-      "actor_b": "ISRAEL",
-      "relationship": "neutral",
-      "goldstein_avg": -1.48,
-      "confidence": 0.14,
+      "actor_b": "IRAN",
+      "relationship": "opposed",
+      "goldstein_avg": -1.713,
+      "confidence": 0.16,
       "source": "gdelt_tone"
     },
     {
-      "house_a": "High House Shadow",
+      "house_a": "High House Words",
+      "house_b": "High House Coin",
+      "actor_a": "CHINA",
+      "actor_b": "IRAN",
+      "relationship": "opposed",
+      "goldstein_avg": -1.713,
+      "confidence": 0.16,
+      "source": "gdelt_tone"
+    },
+    {
+      "house_a": "High House Words",
       "house_b": "High House War",
       "actor_a": "CHINA",
-      "actor_b": "ISRAEL",
-      "relationship": "neutral",
-      "goldstein_avg": -1.48,
-      "confidence": 0.14,
+      "actor_b": "IRAN",
+      "relationship": "opposed",
+      "goldstein_avg": -1.713,
+      "confidence": 0.16,
+      "source": "gdelt_tone"
+    },
+    {
+      "house_a": "High House Coin",
+      "house_b": "High House War",
+      "actor_a": "IRAN",
+      "actor_b": "IRAN",
+      "relationship": "opposed",
+      "goldstein_avg": -2.676,
+      "confidence": 0.16,
       "source": "gdelt_tone"
     }
   ],
   "house_trends": {
     "High House War": {
-      "trend": "rising",
-      "trend_ratio": 3.16,
+      "trend": "stable",
+      "trend_ratio": 0.957,
       "source": "gdelt_volume"
     }
   }
