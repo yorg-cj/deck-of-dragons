@@ -1,35 +1,6 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-24",
   "cards": [
-    {
-      "house": "High House Iron",
-      "title": "The Merchant",
-      "reversed": true,
-      "confidence": 0.419,
-      "scores": {
-        "High House War": 0.085,
-        "High House Coin": 0.214,
-        "High House Shadow": 0.155,
-        "High House Life": 0.091,
-        "High House Iron": 0.419,
-        "High House Words": 0.06,
-        "High House Chains": 0.101
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.55,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.999
-      },
-      "article": {
-        "title": "Can Anthropic Revive the A.I. Trade?",
-        "url": "https://www.nytimes.com/2026/11/20/business/dealbook/anthropic-ipo-ai-rally.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "CENTER"
-    },
     {
       "house": "High House Shadow",
       "title": "The Knight",
@@ -57,21 +28,52 @@
         "source": "nyt",
         "full_text": null
       },
+      "position": "CENTER"
+    },
+    {
+      "house": "High House Iron",
+      "title": "The Merchant",
+      "reversed": true,
+      "confidence": 0.403,
+      "scores": {
+        "High House War": 0.102,
+        "High House Coin": 0.109,
+        "High House Shadow": 0.278,
+        "High House Life": 0.225,
+        "High House Iron": 0.403,
+        "High House Words": 0.124,
+        "High House Chains": 0.069
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.6,
+        "matched_signals": [
+          "outage"
+        ],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.99
+      },
+      "article": {
+        "title": "A New Era of A.I.-Driven Chaos? That Might Just Be Progress.",
+        "url": "https://www.nytimes.com/2026/11/21/science/outages-tech-history.html",
+        "source": "nyt",
+        "full_text": null
+      },
       "position": "ASCENDING"
     },
     {
-      "house": "High House Words",
-      "title": "The Weaver",
+      "house": "High House Chains",
+      "title": "The Knight",
       "reversed": true,
-      "confidence": 0.398,
+      "confidence": 0.379,
       "scores": {
-        "High House War": 0.084,
-        "High House Coin": 0.168,
-        "High House Shadow": 0.148,
-        "High House Life": 0.113,
-        "High House Iron": 0.003,
-        "High House Words": 0.398,
-        "High House Chains": 0.147
+        "High House War": 0.18,
+        "High House Coin": 0.26,
+        "High House Shadow": 0.081,
+        "High House Life": 0.181,
+        "High House Iron": -0.005,
+        "High House Words": 0.286,
+        "High House Chains": 0.379
       },
       "reversal": {
         "reversed": true,
@@ -81,72 +83,70 @@
         "sentiment_score": 0.998
       },
       "article": {
-        "title": "China Bars Bloomberg Reporter From Trilateral Talks for Asking a Question",
-        "url": "https://www.nytimes.com/2026/11/19/world/asia/trump-summit-china-media-bloomberg-reporter-nvidia.html",
-        "source": "nyt",
+        "title": "PACNEWS THREE, 24 NOVEMBER 2026",
+        "url": "https://islandsbusiness.com/pacnews/pacnews-three-24-november-2026",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "FOUNDATION"
     },
     {
-      "house": "High House Coin",
-      "title": "The King",
+      "house": "High House Words",
+      "title": "The Weaver",
       "reversed": true,
-      "confidence": 0.358,
+      "confidence": 0.378,
       "scores": {
-        "High House War": -0.081,
-        "High House Coin": 0.358,
-        "High House Shadow": 0.244,
-        "High House Life": 0.077,
-        "High House Iron": 0.049,
-        "High House Words": 0.24,
-        "High House Chains": 0.271
+        "High House War": 0.292,
+        "High House Coin": 0.268,
+        "High House Shadow": 0.103,
+        "High House Life": 0.062,
+        "High House Iron": -0.029,
+        "High House Words": 0.378,
+        "High House Chains": 0.297
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.7,
-        "matched_signals": [
-          "sanction"
-        ],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.948
-      },
-      "article": {
-        "title": "EU proposes sweeping new Russia sanctions targeting banks, crypto and sports events",
-        "url": "https://abcnews.com/International/wireStory/eu-proposes-sweeping-new-russia-sanctions-targeting-banks-138382150",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "WANING"
-    },
-    {
-      "house": "High House Chains",
-      "title": "The Knight",
-      "reversed": true,
-      "confidence": 0.343,
-      "scores": {
-        "High House War": -0.022,
-        "High House Coin": 0.328,
-        "High House Shadow": 0.215,
-        "High House Life": 0.083,
-        "High House Iron": 0.07,
-        "High House Words": 0.259,
-        "High House Chains": 0.343
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.517,
+        "confidence": 0.543,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.94
+        "sentiment_score": 0.987
       },
       "article": {
-        "title": "Trump Administration Hits International Criminal Court With Severe Sanctions",
-        "url": "https://www.nytimes.com/2026/10/09/us/politics/trump-international-criminal-court-sanctions.html",
+        "title": "Shock and Dread in the Gulf",
+        "url": "https://www.nytimes.com/2026/11/17/opinion/gulf-iran-israel-war.html",
         "source": "nyt",
         "full_text": null
       },
       "position": "WILD"
+    },
+    {
+      "house": "High House Coin",
+      "title": "The King",
+      "reversed": true,
+      "confidence": 0.372,
+      "scores": {
+        "High House War": 0.05,
+        "High House Coin": 0.372,
+        "High House Shadow": 0.128,
+        "High House Life": 0.104,
+        "High House Iron": 0.125,
+        "High House Words": 0.065,
+        "High House Chains": 0.3
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.52,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.946
+      },
+      "article": {
+        "title": "Stablecoins can\u2019t fix Nigeria\u2019s FX liquidity crisis \u2013 Operator",
+        "url": "https://punchng.com/stablecoins-cant-fix-nigerias-fx-liquidity-crisis-operator",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "WANING"
     },
     {
       "house": "High House Life",
@@ -210,34 +210,24 @@
   "relationships": [
     {
       "house_a": "High House Shadow",
-      "house_b": "High House Words",
-      "actor_a": "CHINA",
-      "actor_b": "CHINA",
-      "relationship": "neutral",
-      "goldstein_avg": -0.075,
-      "confidence": 0.22,
-      "source": "gdelt_tone"
-    },
-    {
-      "house_a": "High House Shadow",
       "house_b": "High House Life",
       "actor_a": "CHINA",
       "actor_b": "NEW IRELAND",
       "relationship": "neutral",
-      "goldstein_avg": -0.523,
-      "confidence": 0.22,
+      "goldstein_avg": -0.586,
+      "confidence": 0.28,
       "source": "gdelt_tone"
     }
   ],
   "house_trends": {
     "High House Coin": {
       "trend": "falling",
-      "trend_ratio": 0.0,
+      "trend_ratio": 0.749,
       "source": "gdelt_volume"
     },
     "High House War": {
       "trend": "rising",
-      "trend_ratio": 1.697,
+      "trend_ratio": 2.159,
       "source": "gdelt_volume"
     }
   }
