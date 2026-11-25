@@ -1,65 +1,34 @@
 {
-  "date": "2026-11-24",
+  "date": "2026-11-25",
   "cards": [
-    {
-      "house": "High House Shadow",
-      "title": "The Knight",
-      "reversed": false,
-      "confidence": 0.412,
-      "scores": {
-        "High House War": 0.059,
-        "High House Coin": 0.201,
-        "High House Shadow": 0.412,
-        "High House Life": 0.156,
-        "High House Iron": 0.288,
-        "High House Words": 0.124,
-        "High House Chains": 0.186
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.994
-      },
-      "article": {
-        "title": "China\u2019s Spies Set Sights on A.I. Chips Years Before Nvidia Scandal",
-        "url": "https://www.nytimes.com/2026/11/21/world/asia/china-nvidia-spy-chips-state-security.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "CENTER"
-    },
     {
       "house": "High House Iron",
       "title": "The Merchant",
       "reversed": true,
-      "confidence": 0.403,
+      "confidence": 0.412,
       "scores": {
-        "High House War": 0.102,
-        "High House Coin": 0.109,
-        "High House Shadow": 0.278,
-        "High House Life": 0.225,
-        "High House Iron": 0.403,
-        "High House Words": 0.124,
-        "High House Chains": 0.069
+        "High House War": 0.009,
+        "High House Coin": 0.155,
+        "High House Shadow": 0.216,
+        "High House Life": 0.117,
+        "High House Iron": 0.412,
+        "High House Words": 0.052,
+        "High House Chains": -0.022
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.6,
-        "matched_signals": [
-          "outage"
-        ],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.99
+        "confidence": 0.547,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.994
       },
       "article": {
-        "title": "A New Era of A.I.-Driven Chaos? That Might Just Be Progress.",
-        "url": "https://www.nytimes.com/2026/11/21/science/outages-tech-history.html",
-        "source": "nyt",
+        "title": "Anthropic\u2019s slide puts Wall Street\u2019s AI profit expectations to the test",
+        "url": "https://www.thehindubusinessline.com/markets/anthropics-slide-puts-wall-streets-ai-profit-expectations-to-the-test/article71743914.ece",
+        "source": "worldnews",
         "full_text": null
       },
-      "position": "ASCENDING"
+      "position": "CENTER"
     },
     {
       "house": "High House Chains",
@@ -88,7 +57,7 @@
         "source": "worldnews",
         "full_text": null
       },
-      "position": "FOUNDATION"
+      "position": "ASCENDING"
     },
     {
       "house": "High House Words",
@@ -117,117 +86,130 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
-    },
-    {
-      "house": "High House Coin",
-      "title": "The King",
-      "reversed": true,
-      "confidence": 0.372,
-      "scores": {
-        "High House War": 0.05,
-        "High House Coin": 0.372,
-        "High House Shadow": 0.128,
-        "High House Life": 0.104,
-        "High House Iron": 0.125,
-        "High House Words": 0.065,
-        "High House Chains": 0.3
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.52,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.946
-      },
-      "article": {
-        "title": "Stablecoins can\u2019t fix Nigeria\u2019s FX liquidity crisis \u2013 Operator",
-        "url": "https://punchng.com/stablecoins-cant-fix-nigerias-fx-liquidity-crisis-operator",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "WANING"
-    },
-    {
-      "house": "High House Life",
-      "title": "The King",
-      "reversed": true,
-      "confidence": 0.337,
-      "scores": {
-        "High House War": 0.008,
-        "High House Coin": -0.009,
-        "High House Shadow": -0.053,
-        "High House Life": 0.337,
-        "High House Iron": 0.047,
-        "High House Words": 0.036,
-        "High House Chains": 0.089
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.542,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.986
-      },
-      "article": {
-        "title": "Gardens in distress: drought, pollution and deep-sea mining in New Ireland",
-        "url": "https://www.postcourier.com.pg/gardens-in-distress-drought-pollution-and-deep-sea-mining-in-new-ireland",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "WILD"
+      "position": "FOUNDATION"
     },
     {
       "house": "High House War",
       "title": "The Army",
       "reversed": true,
-      "confidence": 0.299,
+      "confidence": 0.357,
       "scores": {
-        "High House War": 0.299,
-        "High House Coin": 0.066,
-        "High House Shadow": 0.002,
-        "High House Life": 0.039,
-        "High House Iron": 0.029,
-        "High House Words": 0.105,
-        "High House Chains": 0.08
+        "High House War": 0.357,
+        "High House Coin": 0.06,
+        "High House Shadow": 0.189,
+        "High House Life": 0.041,
+        "High House Iron": 0.121,
+        "High House Words": 0.14,
+        "High House Chains": 0.07
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.55,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.999
+      },
+      "article": {
+        "title": "Iowa\u2019s Toxic Explosion",
+        "url": "https://www.nytimes.com/2026/11/24/climate/iowas-toxic-explosion.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "EMERGING"
+    },
+    {
+      "house": "High House Shadow",
+      "title": "The Knight",
+      "reversed": false,
+      "confidence": 0.355,
+      "scores": {
+        "High House War": 0.014,
+        "High House Coin": 0.182,
+        "High House Shadow": 0.355,
+        "High House Life": 0.084,
+        "High House Iron": 0.135,
+        "High House Words": 0.154,
+        "High House Chains": 0.142
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.898
+      },
+      "article": {
+        "title": "U.S. Tracked Alice Huang\u2019s Contacts With China Spy Agency During Nvidia Affair",
+        "url": "https://www.nytimes.com/2026/11/22/us/politics/alice-huang-china-spy-agency-nvidia.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "WILD"
+    },
+    {
+      "house": "High House Coin",
+      "title": "The Merchant",
+      "reversed": true,
+      "confidence": 0.342,
+      "scores": {
+        "High House War": 0.179,
+        "High House Coin": 0.342,
+        "High House Shadow": 0.328,
+        "High House Life": 0.086,
+        "High House Iron": 0.131,
+        "High House Words": 0.243,
+        "High House Chains": 0.154
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.55,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.999
+      },
+      "article": {
+        "title": "When You\u2019re a Star They Let You Compromise National Security",
+        "url": "https://www.nytimes.com/2026/11/23/opinion/jensen-huang-trump-reinstated.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "WILD"
+    },
+    {
+      "house": "High House Life",
+      "title": "The King",
+      "reversed": true,
+      "confidence": 0.301,
+      "scores": {
+        "High House War": 0.15,
+        "High House Coin": 0.122,
+        "High House Shadow": 0.241,
+        "High House Life": 0.301,
+        "High House Iron": 0.052,
+        "High House Words": 0.152,
+        "High House Chains": 0.099
       },
       "reversal": {
         "reversed": true,
         "confidence": 0.549,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.997
+        "sentiment_score": 0.999
       },
       "article": {
-        "title": "Democrats Can\u2019t Own This War",
-        "url": "https://www.nytimes.com/2026/11/23/opinion/defund-iran-war-democrats.html",
+        "title": "The Science That U.N.C. Sacrificed to Avoid the Wrath of Trump",
+        "url": "https://www.nytimes.com/2026/11/13/us/university-north-carolina-science-research-cuts-trump.html",
         "source": "nyt",
         "full_text": null
       },
-      "position": "EMERGING"
+      "position": "WANING"
     }
   ],
-  "relationships": [
-    {
-      "house_a": "High House Shadow",
-      "house_b": "High House Life",
-      "actor_a": "CHINA",
-      "actor_b": "NEW IRELAND",
-      "relationship": "neutral",
-      "goldstein_avg": -0.586,
-      "confidence": 0.28,
-      "source": "gdelt_tone"
-    }
-  ],
+  "relationships": [],
   "house_trends": {
-    "High House Coin": {
-      "trend": "falling",
-      "trend_ratio": 0.749,
-      "source": "gdelt_volume"
-    },
     "High House War": {
       "trend": "rising",
-      "trend_ratio": 2.159,
+      "trend_ratio": 2.26,
       "source": "gdelt_volume"
     }
   }
