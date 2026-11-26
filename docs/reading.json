@@ -1,48 +1,48 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-11-26",
   "cards": [
     {
-      "house": "High House Iron",
-      "title": "The Merchant",
-      "reversed": true,
-      "confidence": 0.412,
+      "house": "High House Words",
+      "title": "The Weaver",
+      "reversed": false,
+      "confidence": 0.518,
       "scores": {
-        "High House War": 0.009,
-        "High House Coin": 0.155,
-        "High House Shadow": 0.216,
-        "High House Life": 0.117,
-        "High House Iron": 0.412,
-        "High House Words": 0.052,
-        "High House Chains": -0.022
+        "High House War": 0.084,
+        "High House Coin": 0.144,
+        "High House Shadow": 0.283,
+        "High House Life": 0.203,
+        "High House Iron": 0.062,
+        "High House Words": 0.518,
+        "High House Chains": 0.203
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.547,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.994
+        "sentiment": "POSITIVE",
+        "sentiment_score": 1.0
       },
       "article": {
-        "title": "Anthropic\u2019s slide puts Wall Street\u2019s AI profit expectations to the test",
-        "url": "https://www.thehindubusinessline.com/markets/anthropics-slide-puts-wall-streets-ai-profit-expectations-to-the-test/article71743914.ece",
+        "title": "25 Years of Countercurrents: A Voice of Truth, Justice and Inclusiveness",
+        "url": "https://countercurrents.org/2026/11/25-years-of-countercurrents-a-voice-of-truth-justice-and-inclusiveness",
         "source": "worldnews",
         "full_text": null
       },
       "position": "CENTER"
     },
     {
-      "house": "High House Chains",
-      "title": "The Knight",
+      "house": "High House Life",
+      "title": "The King",
       "reversed": true,
-      "confidence": 0.379,
+      "confidence": 0.384,
       "scores": {
-        "High House War": 0.18,
-        "High House Coin": 0.26,
-        "High House Shadow": 0.081,
-        "High House Life": 0.181,
-        "High House Iron": -0.005,
-        "High House Words": 0.286,
-        "High House Chains": 0.379
+        "High House War": 0.049,
+        "High House Coin": -0.012,
+        "High House Shadow": -0.029,
+        "High House Life": 0.384,
+        "High House Iron": 0.073,
+        "High House Words": 0.035,
+        "High House Chains": 0.078
       },
       "reversal": {
         "reversed": true,
@@ -52,70 +52,70 @@
         "sentiment_score": 0.998
       },
       "article": {
-        "title": "PACNEWS THREE, 24 NOVEMBER 2026",
-        "url": "https://islandsbusiness.com/pacnews/pacnews-three-24-november-2026",
+        "title": "Gardens in distress: drought, pollution and deep-sea mining in New Ireland",
+        "url": "https://islandsbusiness.com/news-break/gardens-in-distress-drought-pollution-and-deep-sea-mining-in-new-ireland",
         "source": "worldnews",
         "full_text": null
       },
       "position": "ASCENDING"
     },
     {
-      "house": "High House Words",
-      "title": "The Weaver",
-      "reversed": true,
-      "confidence": 0.378,
+      "house": "High House War",
+      "title": "The Army",
+      "reversed": false,
+      "confidence": 0.373,
       "scores": {
-        "High House War": 0.292,
-        "High House Coin": 0.268,
-        "High House Shadow": 0.103,
-        "High House Life": 0.062,
-        "High House Iron": -0.029,
-        "High House Words": 0.378,
-        "High House Chains": 0.297
+        "High House War": 0.373,
+        "High House Coin": 0.087,
+        "High House Shadow": 0.175,
+        "High House Life": 0.187,
+        "High House Iron": 0.149,
+        "High House Words": 0.236,
+        "High House Chains": 0.258
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.543,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.987
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.961
       },
       "article": {
-        "title": "Shock and Dread in the Gulf",
-        "url": "https://www.nytimes.com/2026/11/17/opinion/gulf-iran-israel-war.html",
-        "source": "nyt",
+        "title": "Bridging Regions - Indo-Pacific Defense FORUM",
+        "url": "https://ipdefenseforum.com/2026/11/bridging-regions",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "FOUNDATION"
     },
     {
-      "house": "High House War",
-      "title": "The Army",
+      "house": "High House Coin",
+      "title": "The Throne",
       "reversed": true,
-      "confidence": 0.357,
+      "confidence": 0.371,
       "scores": {
-        "High House War": 0.357,
-        "High House Coin": 0.06,
-        "High House Shadow": 0.189,
-        "High House Life": 0.041,
-        "High House Iron": 0.121,
-        "High House Words": 0.14,
-        "High House Chains": 0.07
+        "High House War": 0.023,
+        "High House Coin": 0.371,
+        "High House Shadow": 0.224,
+        "High House Life": 0.091,
+        "High House Iron": 0.352,
+        "High House Words": 0.053,
+        "High House Chains": 0.117
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.55,
+        "confidence": 0.545,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.999
+        "sentiment_score": 0.991
       },
       "article": {
-        "title": "Iowa\u2019s Toxic Explosion",
-        "url": "https://www.nytimes.com/2026/11/24/climate/iowas-toxic-explosion.html",
+        "title": "Price Stability. Max Employment. Leave It to the Bots.",
+        "url": "https://www.nytimes.com/2026/11/26/opinion/federal-reserve-artifical-intelligence.html",
         "source": "nyt",
         "full_text": null
       },
-      "position": "EMERGING"
+      "position": "WILD"
     },
     {
       "house": "High House Shadow",
@@ -147,70 +147,85 @@
       "position": "WILD"
     },
     {
-      "house": "High House Coin",
+      "house": "High House Iron",
       "title": "The Merchant",
-      "reversed": true,
-      "confidence": 0.342,
+      "reversed": false,
+      "confidence": 0.352,
       "scores": {
-        "High House War": 0.179,
-        "High House Coin": 0.342,
-        "High House Shadow": 0.328,
-        "High House Life": 0.086,
-        "High House Iron": 0.131,
-        "High House Words": 0.243,
-        "High House Chains": 0.154
+        "High House War": 0.229,
+        "High House Coin": 0.101,
+        "High House Shadow": 0.025,
+        "High House Life": 0.094,
+        "High House Iron": 0.352,
+        "High House Words": 0.052,
+        "High House Chains": 0.137
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.55,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
+        "sentiment": "POSITIVE",
         "sentiment_score": 0.999
       },
       "article": {
-        "title": "When You\u2019re a Star They Let You Compromise National Security",
-        "url": "https://www.nytimes.com/2026/11/23/opinion/jensen-huang-trump-reinstated.html",
-        "source": "nyt",
+        "title": "India, UAE to Fast-Track Co-Development of Next-Gen Defence Equipment",
+        "url": "https://www.deccanchronicle.com/world/india-uae-to-fast-track-co-development-of-next-gen-defence-equipment-2008285",
+        "source": "worldnews",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "EMERGING"
     },
     {
-      "house": "High House Life",
-      "title": "The King",
+      "house": "High House Chains",
+      "title": "The Knight",
       "reversed": true,
-      "confidence": 0.301,
+      "confidence": 0.343,
       "scores": {
-        "High House War": 0.15,
-        "High House Coin": 0.122,
-        "High House Shadow": 0.241,
-        "High House Life": 0.301,
-        "High House Iron": 0.052,
-        "High House Words": 0.152,
-        "High House Chains": 0.099
+        "High House War": -0.022,
+        "High House Coin": 0.328,
+        "High House Shadow": 0.215,
+        "High House Life": 0.083,
+        "High House Iron": 0.07,
+        "High House Words": 0.259,
+        "High House Chains": 0.343
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.549,
+        "confidence": 0.517,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.999
+        "sentiment_score": 0.94
       },
       "article": {
-        "title": "The Science That U.N.C. Sacrificed to Avoid the Wrath of Trump",
-        "url": "https://www.nytimes.com/2026/11/13/us/university-north-carolina-science-research-cuts-trump.html",
+        "title": "Trump Administration Hits International Criminal Court With Severe Sanctions",
+        "url": "https://www.nytimes.com/2026/10/09/us/politics/trump-international-criminal-court-sanctions.html",
         "source": "nyt",
         "full_text": null
       },
       "position": "WANING"
     }
   ],
-  "relationships": [],
-  "house_trends": {
-    "High House War": {
-      "trend": "rising",
-      "trend_ratio": 2.26,
-      "source": "gdelt_volume"
+  "relationships": [
+    {
+      "house_a": "High House Life",
+      "house_b": "High House Iron",
+      "actor_a": "NEW IRELAND",
+      "actor_b": "INDIA",
+      "relationship": "neutral",
+      "goldstein_avg": -0.203,
+      "confidence": 0.39,
+      "source": "gdelt_tone"
+    },
+    {
+      "house_a": "High House Coin",
+      "house_b": "High House Iron",
+      "actor_a": "BOTS",
+      "actor_b": "INDIA",
+      "relationship": "neutral",
+      "goldstein_avg": -0.087,
+      "confidence": 0.39,
+      "source": "gdelt_tone"
     }
-  }
+  ],
+  "house_trends": {}
 }
