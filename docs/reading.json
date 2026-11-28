@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "cards": [
     {
       "house": "High House Words",
@@ -33,27 +33,56 @@
     {
       "house": "High House Iron",
       "title": "The Merchant",
-      "reversed": true,
-      "confidence": 0.456,
+      "reversed": false,
+      "confidence": 0.4,
       "scores": {
-        "High House War": 0.094,
-        "High House Coin": 0.137,
-        "High House Shadow": 0.197,
-        "High House Life": 0.054,
-        "High House Iron": 0.456,
-        "High House Words": 0.018,
-        "High House Chains": 0.006
+        "High House War": 0.089,
+        "High House Coin": 0.172,
+        "High House Shadow": 0.211,
+        "High House Life": 0.095,
+        "High House Iron": 0.4,
+        "High House Words": 0.145,
+        "High House Chains": 0.055
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.534,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.972
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.998
       },
       "article": {
-        "title": "C3.ai vs. UiPath: Which Technology Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/11/27/c3ai-vs-uipath-which-technology-stock-is-a-better-buy-for-2027",
+        "title": "How Leadership & Research Is Driving China\u2019s Tech Ascent",
+        "url": "https://www.deccanchronicle.com/opinion/columnists/how-leadership-research-is-driving-chinas-tech-ascent-2008874",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "ASCENDING"
+    },
+    {
+      "house": "High House War",
+      "title": "The Army",
+      "reversed": false,
+      "confidence": 0.395,
+      "scores": {
+        "High House War": 0.395,
+        "High House Coin": 0.148,
+        "High House Shadow": 0.173,
+        "High House Life": 0.078,
+        "High House Iron": 0.067,
+        "High House Words": 0.18,
+        "High House Chains": 0.161
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.939
+      },
+      "article": {
+        "title": "Makkah Alliance \u2014 from strategic vision to collective defense",
+        "url": "https://www.arabnews.com/opinion/makkah-alliance-from-strategic-vision-to-collective-defense-3014395",
         "source": "worldnews",
         "full_text": null
       },
@@ -115,91 +144,62 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "EMERGING"
-    },
-    {
-      "house": "High House War",
-      "title": "The Army",
-      "reversed": true,
-      "confidence": 0.357,
-      "scores": {
-        "High House War": 0.357,
-        "High House Coin": 0.06,
-        "High House Shadow": 0.189,
-        "High House Life": 0.041,
-        "High House Iron": 0.121,
-        "High House Words": 0.14,
-        "High House Chains": 0.07
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.55,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.999
-      },
-      "article": {
-        "title": "Iowa\u2019s Toxic Explosion",
-        "url": "https://www.nytimes.com/2026/11/24/climate/iowas-toxic-explosion.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "ASCENDING"
+      "position": "WILD"
     },
     {
       "house": "High House Shadow",
       "title": "The Knight",
-      "reversed": false,
+      "reversed": true,
       "confidence": 0.355,
       "scores": {
         "High House War": 0.014,
-        "High House Coin": 0.182,
+        "High House Coin": 0.177,
         "High House Shadow": 0.355,
-        "High House Life": 0.084,
-        "High House Iron": 0.135,
-        "High House Words": 0.154,
-        "High House Chains": 0.142
+        "High House Life": 0.164,
+        "High House Iron": 0.038,
+        "High House Words": 0.162,
+        "High House Chains": 0.114
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.546,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.898
+        "sentiment_score": 0.993
       },
       "article": {
-        "title": "U.S. Tracked Alice Huang\u2019s Contacts With China Spy Agency During Nvidia Affair",
-        "url": "https://www.nytimes.com/2026/11/22/us/politics/alice-huang-china-spy-agency-nvidia.html",
+        "title": "Officials Brief Congressional Staff on Intelligence Surrounding Nvidia Affair",
+        "url": "https://www.nytimes.com/2026/11/24/us/politics/intelligence-nvidia-affair-congressional-briefing.html",
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "EMERGING"
     },
     {
       "house": "High House Chains",
       "title": "The Knight",
-      "reversed": false,
-      "confidence": 0.334,
+      "reversed": true,
+      "confidence": 0.343,
       "scores": {
-        "High House War": 0.151,
-        "High House Coin": 0.193,
-        "High House Shadow": 0.128,
-        "High House Life": 0.213,
-        "High House Iron": 0.063,
-        "High House Words": 0.232,
-        "High House Chains": 0.334
+        "High House War": -0.022,
+        "High House Coin": 0.328,
+        "High House Shadow": 0.215,
+        "High House Life": 0.083,
+        "High House Iron": 0.07,
+        "High House Words": 0.259,
+        "High House Chains": 0.343
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.517,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.513
+        "sentiment_score": 0.94
       },
       "article": {
-        "title": "PACNEWS THREE, 25 NOVEMBER 2026",
-        "url": "https://islandsbusiness.com/pacnews/pacnews-three-25-november-2026",
-        "source": "worldnews",
+        "title": "Trump Administration Hits International Criminal Court With Severe Sanctions",
+        "url": "https://www.nytimes.com/2026/10/09/us/politics/trump-international-criminal-court-sanctions.html",
+        "source": "nyt",
         "full_text": null
       },
       "position": "WANING"
@@ -208,49 +208,39 @@
   "relationships": [
     {
       "house_a": "High House Words",
-      "house_b": "High House Life",
+      "house_b": "High House War",
       "actor_a": "JUSTICE",
-      "actor_b": "NEW IRELAND",
+      "actor_b": "MAKKAH ALLIANCE",
       "relationship": "neutral",
-      "goldstein_avg": -1.02,
-      "confidence": 0.41,
+      "goldstein_avg": -0.009,
+      "confidence": 0.46,
       "source": "gdelt_tone"
     },
     {
       "house_a": "High House Words",
-      "house_b": "High House War",
+      "house_b": "High House Life",
       "actor_a": "JUSTICE",
-      "actor_b": "IOWA",
-      "relationship": "opposed",
-      "goldstein_avg": -1.854,
-      "confidence": 0.41,
+      "actor_b": "NEW IRELAND",
+      "relationship": "neutral",
+      "goldstein_avg": -1.224,
+      "confidence": 0.46,
       "source": "gdelt_tone"
     },
     {
-      "house_a": "High House Life",
-      "house_b": "High House Coin",
-      "actor_a": "NEW IRELAND",
-      "actor_b": "BOTS",
+      "house_a": "High House Words",
+      "house_b": "High House Shadow",
+      "actor_a": "JUSTICE",
+      "actor_b": "INTELLIGENCE SURROUNDING NVIDIA AFFAIR",
       "relationship": "neutral",
-      "goldstein_avg": 0.172,
-      "confidence": 0.41,
-      "source": "gdelt_tone"
-    },
-    {
-      "house_a": "High House Life",
-      "house_b": "High House War",
-      "actor_a": "NEW IRELAND",
-      "actor_b": "IOWA",
-      "relationship": "neutral",
-      "goldstein_avg": 0.0,
-      "confidence": 0.41,
+      "goldstein_avg": -0.167,
+      "confidence": 0.46,
       "source": "gdelt_tone"
     }
   ],
   "house_trends": {
     "High House Coin": {
-      "trend": "rising",
-      "trend_ratio": 3.153,
+      "trend": "stable",
+      "trend_ratio": 1.111,
       "source": "gdelt_volume"
     }
   }
