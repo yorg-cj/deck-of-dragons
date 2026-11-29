@@ -1,92 +1,63 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "cards": [
     {
-      "house": "High House Words",
-      "title": "The Weaver",
+      "house": "High House Iron",
+      "title": "The Merchant",
       "reversed": false,
-      "confidence": 0.518,
+      "confidence": 0.523,
       "scores": {
-        "High House War": 0.084,
-        "High House Coin": 0.144,
-        "High House Shadow": 0.283,
-        "High House Life": 0.203,
-        "High House Iron": 0.062,
-        "High House Words": 0.518,
-        "High House Chains": 0.203
+        "High House War": 0.083,
+        "High House Coin": 0.12,
+        "High House Shadow": 0.205,
+        "High House Life": 0.124,
+        "High House Iron": 0.523,
+        "High House Words": 0.052,
+        "High House Chains": 0.019
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
         "sentiment": "POSITIVE",
-        "sentiment_score": 1.0
+        "sentiment_score": 0.995
       },
       "article": {
-        "title": "25 Years of Countercurrents: A Voice of Truth, Justice and Inclusiveness",
-        "url": "https://countercurrents.org/2026/11/25-years-of-countercurrents-a-voice-of-truth-justice-and-inclusiveness",
+        "title": "AI is creating a \u2018future shock\u2019 for businesses: 5 ways to adapt today",
+        "url": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt",
         "source": "worldnews",
         "full_text": null
       },
       "position": "CENTER"
     },
     {
-      "house": "High House Iron",
-      "title": "The Merchant",
+      "house": "High House Shadow",
+      "title": "The Assassin",
       "reversed": false,
-      "confidence": 0.4,
+      "confidence": 0.398,
       "scores": {
-        "High House War": 0.089,
-        "High House Coin": 0.172,
-        "High House Shadow": 0.211,
-        "High House Life": 0.095,
-        "High House Iron": 0.4,
-        "High House Words": 0.145,
-        "High House Chains": 0.055
+        "High House War": 0.058,
+        "High House Coin": 0.104,
+        "High House Shadow": 0.398,
+        "High House Life": 0.074,
+        "High House Iron": 0.062,
+        "High House Words": 0.2,
+        "High House Chains": 0.101
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
         "sentiment": "POSITIVE",
-        "sentiment_score": 0.998
+        "sentiment_score": 0.991
       },
       "article": {
-        "title": "How Leadership & Research Is Driving China\u2019s Tech Ascent",
-        "url": "https://www.deccanchronicle.com/opinion/columnists/how-leadership-research-is-driving-chinas-tech-ascent-2008874",
-        "source": "worldnews",
+        "title": "My Father, John le Carr\u00e9, Knew Whom to Trust",
+        "url": "https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html",
+        "source": "nyt",
         "full_text": null
       },
       "position": "ASCENDING"
-    },
-    {
-      "house": "High House War",
-      "title": "The Army",
-      "reversed": false,
-      "confidence": 0.395,
-      "scores": {
-        "High House War": 0.395,
-        "High House Coin": 0.148,
-        "High House Shadow": 0.173,
-        "High House Life": 0.078,
-        "High House Iron": 0.067,
-        "High House Words": 0.18,
-        "High House Chains": 0.161
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.939
-      },
-      "article": {
-        "title": "Makkah Alliance \u2014 from strategic vision to collective defense",
-        "url": "https://www.arabnews.com/opinion/makkah-alliance-from-strategic-vision-to-collective-defense-3014395",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "FOUNDATION"
     },
     {
       "house": "High House Life",
@@ -113,6 +84,35 @@
         "title": "Gardens in distress: drought, pollution and deep-sea mining in New Ireland",
         "url": "https://islandsbusiness.com/news-break/gardens-in-distress-drought-pollution-and-deep-sea-mining-in-new-ireland",
         "source": "worldnews",
+        "full_text": null
+      },
+      "position": "FOUNDATION"
+    },
+    {
+      "house": "High House Words",
+      "title": "The Weaver",
+      "reversed": true,
+      "confidence": 0.378,
+      "scores": {
+        "High House War": 0.292,
+        "High House Coin": 0.268,
+        "High House Shadow": 0.103,
+        "High House Life": 0.062,
+        "High House Iron": -0.029,
+        "High House Words": 0.378,
+        "High House Chains": 0.297
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.543,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.987
+      },
+      "article": {
+        "title": "Shock and Dread in the Gulf",
+        "url": "https://www.nytimes.com/2026/11/17/opinion/gulf-iran-israel-war.html",
+        "source": "nyt",
         "full_text": null
       },
       "position": "WILD"
@@ -144,103 +144,77 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "EMERGING"
     },
     {
-      "house": "High House Shadow",
-      "title": "The Knight",
+      "house": "High House War",
+      "title": "The Army",
       "reversed": true,
-      "confidence": 0.355,
+      "confidence": 0.357,
       "scores": {
-        "High House War": 0.014,
-        "High House Coin": 0.177,
-        "High House Shadow": 0.355,
-        "High House Life": 0.164,
-        "High House Iron": 0.038,
-        "High House Words": 0.162,
-        "High House Chains": 0.114
+        "High House War": 0.357,
+        "High House Coin": 0.06,
+        "High House Shadow": 0.189,
+        "High House Life": 0.041,
+        "High House Iron": 0.121,
+        "High House Words": 0.14,
+        "High House Chains": 0.07
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.546,
+        "confidence": 0.55,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.993
+        "sentiment_score": 0.999
       },
       "article": {
-        "title": "Officials Brief Congressional Staff on Intelligence Surrounding Nvidia Affair",
-        "url": "https://www.nytimes.com/2026/11/24/us/politics/intelligence-nvidia-affair-congressional-briefing.html",
+        "title": "Iowa\u2019s Toxic Explosion",
+        "url": "https://www.nytimes.com/2026/11/24/climate/iowas-toxic-explosion.html",
         "source": "nyt",
         "full_text": null
       },
-      "position": "EMERGING"
+      "position": "WILD"
     },
     {
       "house": "High House Chains",
       "title": "The Knight",
-      "reversed": true,
-      "confidence": 0.343,
+      "reversed": false,
+      "confidence": 0.334,
       "scores": {
-        "High House War": -0.022,
-        "High House Coin": 0.328,
-        "High House Shadow": 0.215,
-        "High House Life": 0.083,
-        "High House Iron": 0.07,
-        "High House Words": 0.259,
-        "High House Chains": 0.343
+        "High House War": 0.151,
+        "High House Coin": 0.193,
+        "High House Shadow": 0.128,
+        "High House Life": 0.213,
+        "High House Iron": 0.063,
+        "High House Words": 0.232,
+        "High House Chains": 0.334
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.517,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.94
+        "sentiment_score": 0.513
       },
       "article": {
-        "title": "Trump Administration Hits International Criminal Court With Severe Sanctions",
-        "url": "https://www.nytimes.com/2026/10/09/us/politics/trump-international-criminal-court-sanctions.html",
-        "source": "nyt",
+        "title": "PACNEWS THREE, 25 NOVEMBER 2026",
+        "url": "https://islandsbusiness.com/pacnews/pacnews-three-25-november-2026",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "WANING"
     }
   ],
-  "relationships": [
-    {
-      "house_a": "High House Words",
-      "house_b": "High House War",
-      "actor_a": "JUSTICE",
-      "actor_b": "MAKKAH ALLIANCE",
-      "relationship": "neutral",
-      "goldstein_avg": -0.009,
-      "confidence": 0.46,
-      "source": "gdelt_tone"
-    },
-    {
-      "house_a": "High House Words",
-      "house_b": "High House Life",
-      "actor_a": "JUSTICE",
-      "actor_b": "NEW IRELAND",
-      "relationship": "neutral",
-      "goldstein_avg": -1.224,
-      "confidence": 0.46,
-      "source": "gdelt_tone"
-    },
-    {
-      "house_a": "High House Words",
-      "house_b": "High House Shadow",
-      "actor_a": "JUSTICE",
-      "actor_b": "INTELLIGENCE SURROUNDING NVIDIA AFFAIR",
-      "relationship": "neutral",
-      "goldstein_avg": -0.167,
-      "confidence": 0.46,
-      "source": "gdelt_tone"
-    }
-  ],
+  "relationships": [],
   "house_trends": {
     "High House Coin": {
-      "trend": "stable",
-      "trend_ratio": 1.111,
+      "trend": "rising",
+      "trend_ratio": 1.257,
+      "source": "gdelt_volume"
+    },
+    "High House War": {
+      "trend": "rising",
+      "trend_ratio": 1.219,
       "source": "gdelt_volume"
     }
   }
