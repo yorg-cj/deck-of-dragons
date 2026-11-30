@@ -1,34 +1,65 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "cards": [
     {
       "house": "High House Iron",
       "title": "The Merchant",
       "reversed": false,
-      "confidence": 0.523,
+      "confidence": 0.457,
       "scores": {
-        "High House War": 0.083,
-        "High House Coin": 0.12,
-        "High House Shadow": 0.205,
-        "High House Life": 0.124,
-        "High House Iron": 0.523,
-        "High House Words": 0.052,
-        "High House Chains": 0.019
+        "High House War": 0.015,
+        "High House Coin": 0.137,
+        "High House Shadow": 0.156,
+        "High House Life": 0.136,
+        "High House Iron": 0.457,
+        "High House Words": -0.041,
+        "High House Chains": 0.068
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
         "sentiment": "POSITIVE",
-        "sentiment_score": 0.995
+        "sentiment_score": 0.998
       },
       "article": {
-        "title": "AI is creating a \u2018future shock\u2019 for businesses: 5 ways to adapt today",
-        "url": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt",
+        "title": "Nvidia Announces \"Massive\" AI Infrastructure Build-Out In US",
+        "url": "https://www.ndtv.com/world-news/nvidia-announces-massive-ai-infrastructure-build-out-in-us-12398821",
         "source": "worldnews",
         "full_text": null
       },
       "position": "CENTER"
+    },
+    {
+      "house": "High House Coin",
+      "title": "The King",
+      "reversed": true,
+      "confidence": 0.444,
+      "scores": {
+        "High House War": 0.077,
+        "High House Coin": 0.444,
+        "High House Shadow": 0.139,
+        "High House Life": -0.005,
+        "High House Iron": 0.053,
+        "High House Words": 0.175,
+        "High House Chains": 0.338
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.7,
+        "matched_signals": [
+          "sanction"
+        ],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.947
+      },
+      "article": {
+        "title": "US Treasury Secretary Bessent targets Iranian regime over 'economic war'; vows to keep cutting Iran's financial lifelines",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/us-treasury-secretary-bessent-targets-iranian-regime-over-economic-war-vows-to-keep-cutting-irans-financial-lifelines/articleshow/136280884.cms",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "ASCENDING"
     },
     {
       "house": "High House Shadow",
@@ -55,35 +86,6 @@
         "title": "My Father, John le Carr\u00e9, Knew Whom to Trust",
         "url": "https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html",
         "source": "nyt",
-        "full_text": null
-      },
-      "position": "ASCENDING"
-    },
-    {
-      "house": "High House Life",
-      "title": "The King",
-      "reversed": true,
-      "confidence": 0.384,
-      "scores": {
-        "High House War": 0.049,
-        "High House Coin": -0.012,
-        "High House Shadow": -0.029,
-        "High House Life": 0.384,
-        "High House Iron": 0.073,
-        "High House Words": 0.035,
-        "High House Chains": 0.078
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.549,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.998
-      },
-      "article": {
-        "title": "Gardens in distress: drought, pollution and deep-sea mining in New Ireland",
-        "url": "https://islandsbusiness.com/news-break/gardens-in-distress-drought-pollution-and-deep-sea-mining-in-new-ireland",
-        "source": "worldnews",
         "full_text": null
       },
       "position": "FOUNDATION"
@@ -118,62 +120,33 @@
       "position": "WILD"
     },
     {
-      "house": "High House Coin",
-      "title": "The Throne",
-      "reversed": true,
-      "confidence": 0.371,
+      "house": "High House War",
+      "title": "The Army",
+      "reversed": false,
+      "confidence": 0.367,
       "scores": {
-        "High House War": 0.023,
-        "High House Coin": 0.371,
-        "High House Shadow": 0.224,
-        "High House Life": 0.091,
-        "High House Iron": 0.352,
-        "High House Words": 0.053,
-        "High House Chains": 0.117
+        "High House War": 0.367,
+        "High House Coin": 0.243,
+        "High House Shadow": 0.069,
+        "High House Life": 0.083,
+        "High House Iron": 0.133,
+        "High House Words": 0.227,
+        "High House Chains": 0.262
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.545,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.991
+        "sentiment_score": 0.63
       },
       "article": {
-        "title": "Price Stability. Max Employment. Leave It to the Bots.",
-        "url": "https://www.nytimes.com/2026/11/26/opinion/federal-reserve-artifical-intelligence.html",
+        "title": "Are We Closer Than We Think to World War III?",
+        "url": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
         "source": "nyt",
         "full_text": null
       },
       "position": "EMERGING"
-    },
-    {
-      "house": "High House War",
-      "title": "The Army",
-      "reversed": true,
-      "confidence": 0.357,
-      "scores": {
-        "High House War": 0.357,
-        "High House Coin": 0.06,
-        "High House Shadow": 0.189,
-        "High House Life": 0.041,
-        "High House Iron": 0.121,
-        "High House Words": 0.14,
-        "High House Chains": 0.07
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.55,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.999
-      },
-      "article": {
-        "title": "Iowa\u2019s Toxic Explosion",
-        "url": "https://www.nytimes.com/2026/11/24/climate/iowas-toxic-explosion.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "WILD"
     },
     {
       "house": "High House Chains",
@@ -202,19 +175,48 @@
         "source": "worldnews",
         "full_text": null
       },
+      "position": "WILD"
+    },
+    {
+      "house": "High House Life",
+      "title": "The King",
+      "reversed": true,
+      "confidence": 0.301,
+      "scores": {
+        "High House War": 0.15,
+        "High House Coin": 0.122,
+        "High House Shadow": 0.241,
+        "High House Life": 0.301,
+        "High House Iron": 0.052,
+        "High House Words": 0.152,
+        "High House Chains": 0.099
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.549,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.999
+      },
+      "article": {
+        "title": "The Science That U.N.C. Sacrificed to Avoid the Wrath of Trump",
+        "url": "https://www.nytimes.com/2026/11/13/us/university-north-carolina-science-research-cuts-trump.html",
+        "source": "nyt",
+        "full_text": null
+      },
       "position": "WANING"
     }
   ],
   "relationships": [],
   "house_trends": {
     "High House Coin": {
-      "trend": "rising",
-      "trend_ratio": 1.257,
+      "trend": "falling",
+      "trend_ratio": 0.573,
       "source": "gdelt_volume"
     },
     "High House War": {
       "trend": "rising",
-      "trend_ratio": 1.219,
+      "trend_ratio": 1.506,
       "source": "gdelt_volume"
     }
   }
