@@ -1,66 +1,6 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "cards": [
-    {
-      "house": "High House Iron",
-      "title": "The Merchant",
-      "reversed": false,
-      "confidence": 0.457,
-      "scores": {
-        "High House War": 0.015,
-        "High House Coin": 0.137,
-        "High House Shadow": 0.156,
-        "High House Life": 0.136,
-        "High House Iron": 0.457,
-        "High House Words": -0.041,
-        "High House Chains": 0.068
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.998
-      },
-      "article": {
-        "title": "Nvidia Announces \"Massive\" AI Infrastructure Build-Out In US",
-        "url": "https://www.ndtv.com/world-news/nvidia-announces-massive-ai-infrastructure-build-out-in-us-12398821",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "CENTER"
-    },
-    {
-      "house": "High House Coin",
-      "title": "The King",
-      "reversed": true,
-      "confidence": 0.444,
-      "scores": {
-        "High House War": 0.077,
-        "High House Coin": 0.444,
-        "High House Shadow": 0.139,
-        "High House Life": -0.005,
-        "High House Iron": 0.053,
-        "High House Words": 0.175,
-        "High House Chains": 0.338
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.7,
-        "matched_signals": [
-          "sanction"
-        ],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.947
-      },
-      "article": {
-        "title": "US Treasury Secretary Bessent targets Iranian regime over 'economic war'; vows to keep cutting Iran's financial lifelines",
-        "url": "https://economictimes.indiatimes.com/news/international/world-news/us-treasury-secretary-bessent-targets-iranian-regime-over-economic-war-vows-to-keep-cutting-irans-financial-lifelines/articleshow/136280884.cms",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "ASCENDING"
-    },
     {
       "house": "High House Shadow",
       "title": "The Assassin",
@@ -88,7 +28,36 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "FOUNDATION"
+      "position": "CENTER"
+    },
+    {
+      "house": "High House Life",
+      "title": "The King",
+      "reversed": false,
+      "confidence": 0.392,
+      "scores": {
+        "High House War": 0.147,
+        "High House Coin": 0.112,
+        "High House Shadow": 0.237,
+        "High House Life": 0.392,
+        "High House Iron": 0.059,
+        "High House Words": 0.214,
+        "High House Chains": 0.155
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.731
+      },
+      "article": {
+        "title": "Global: Vital support for organisations filling healthcare gaps \u2018cut and conditioned\u2019 as authoritarian practices spread \u2013 New Report",
+        "url": "https://www.amnesty.org/en/latest/news/2026/12/support-for-organisations-filling-healthcare-gaps-cut-and-conditioned",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "ASCENDING"
     },
     {
       "house": "High House Words",
@@ -117,7 +86,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "FOUNDATION"
     },
     {
       "house": "High House War",
@@ -146,61 +115,90 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "EMERGING"
+      "position": "WILD"
     },
     {
       "house": "High House Chains",
       "title": "The Knight",
-      "reversed": false,
-      "confidence": 0.334,
+      "reversed": true,
+      "confidence": 0.343,
       "scores": {
-        "High House War": 0.151,
-        "High House Coin": 0.193,
-        "High House Shadow": 0.128,
-        "High House Life": 0.213,
-        "High House Iron": 0.063,
-        "High House Words": 0.232,
-        "High House Chains": 0.334
+        "High House War": -0.022,
+        "High House Coin": 0.328,
+        "High House Shadow": 0.215,
+        "High House Life": 0.083,
+        "High House Iron": 0.07,
+        "High House Words": 0.259,
+        "High House Chains": 0.343
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.517,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.513
+        "sentiment_score": 0.94
       },
       "article": {
-        "title": "PACNEWS THREE, 25 NOVEMBER 2026",
-        "url": "https://islandsbusiness.com/pacnews/pacnews-three-25-november-2026",
-        "source": "worldnews",
+        "title": "Trump Administration Hits International Criminal Court With Severe Sanctions",
+        "url": "https://www.nytimes.com/2026/10/09/us/politics/trump-international-criminal-court-sanctions.html",
+        "source": "nyt",
         "full_text": null
       },
       "position": "WILD"
     },
     {
-      "house": "High House Life",
+      "house": "High House Coin",
       "title": "The King",
-      "reversed": true,
-      "confidence": 0.301,
+      "reversed": false,
+      "confidence": 0.339,
       "scores": {
-        "High House War": 0.15,
-        "High House Coin": 0.122,
-        "High House Shadow": 0.241,
-        "High House Life": 0.301,
-        "High House Iron": 0.052,
-        "High House Words": 0.152,
-        "High House Chains": 0.099
+        "High House War": 0.052,
+        "High House Coin": 0.339,
+        "High House Shadow": 0.124,
+        "High House Life": 0.247,
+        "High House Iron": 0.131,
+        "High House Words": -0.018,
+        "High House Chains": 0.109
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.549,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.999
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.998
       },
       "article": {
-        "title": "The Science That U.N.C. Sacrificed to Avoid the Wrath of Trump",
-        "url": "https://www.nytimes.com/2026/11/13/us/university-north-carolina-science-research-cuts-trump.html",
+        "title": "Trump\u2019s Nvidia Move Heralds a New Front in Economic Intervention",
+        "url": "https://www.nytimes.com/2026/11/24/business/economy/trump-nvidia-national-security-us-economics.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "EMERGING"
+    },
+    {
+      "house": "High House Iron",
+      "title": "The Merchant",
+      "reversed": false,
+      "confidence": 0.316,
+      "scores": {
+        "High House War": 0.023,
+        "High House Coin": 0.143,
+        "High House Shadow": 0.166,
+        "High House Life": 0.109,
+        "High House Iron": 0.316,
+        "High House Words": 0.117,
+        "High House Chains": 0.116
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.925
+      },
+      "article": {
+        "title": "What Taiwan Can Teach America About Building a Chip Industry",
+        "url": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html",
         "source": "nyt",
         "full_text": null
       },
@@ -209,14 +207,14 @@
   ],
   "relationships": [],
   "house_trends": {
-    "High House Coin": {
-      "trend": "falling",
-      "trend_ratio": 0.573,
+    "High House Life": {
+      "trend": "rising",
+      "trend_ratio": 1.394,
       "source": "gdelt_volume"
     },
     "High House War": {
-      "trend": "rising",
-      "trend_ratio": 1.506,
+      "trend": "stable",
+      "trend_ratio": 1.045,
       "source": "gdelt_volume"
     }
   }
