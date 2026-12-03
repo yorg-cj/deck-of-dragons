@@ -1,34 +1,65 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "cards": [
     {
       "house": "High House Shadow",
-      "title": "The Assassin",
-      "reversed": false,
-      "confidence": 0.398,
+      "title": "The Knight",
+      "reversed": true,
+      "confidence": 0.495,
       "scores": {
-        "High House War": 0.058,
-        "High House Coin": 0.104,
-        "High House Shadow": 0.398,
-        "High House Life": 0.074,
-        "High House Iron": 0.062,
-        "High House Words": 0.2,
-        "High House Chains": 0.101
+        "High House War": 0.075,
+        "High House Coin": 0.244,
+        "High House Shadow": 0.495,
+        "High House Life": 0.22,
+        "High House Iron": 0.266,
+        "High House Words": 0.167,
+        "High House Chains": 0.129
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.545,
         "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.991
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.992
       },
       "article": {
-        "title": "My Father, John le Carr\u00e9, Knew Whom to Trust",
-        "url": "https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html",
+        "title": "Silicon Valley\u2019s Spying Problem Goes Beyond Nvidia",
+        "url": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
         "source": "nyt",
         "full_text": null
       },
       "position": "CENTER"
+    },
+    {
+      "house": "High House Coin",
+      "title": "The King",
+      "reversed": true,
+      "confidence": 0.411,
+      "scores": {
+        "High House War": 0.094,
+        "High House Coin": 0.411,
+        "High House Shadow": 0.212,
+        "High House Life": -0.046,
+        "High House Iron": 0.138,
+        "High House Words": 0.155,
+        "High House Chains": 0.251
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.7,
+        "matched_signals": [
+          "sanction"
+        ],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 1.0
+      },
+      "article": {
+        "title": "\"Dominoes falling for Iranian regime\": US Treasury chief Scott Bessent says sanctions decimated Iran's economy",
+        "url": "https://www.aninews.in/news/world/us/dominoes-falling-for-iranian-regime-us-treasury-chief-scott-bessent-says-sanctions-decimated-irans-economy16020261203020926",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "ASCENDING"
     },
     {
       "house": "High House Life",
@@ -57,7 +88,7 @@
         "source": "worldnews",
         "full_text": null
       },
-      "position": "ASCENDING"
+      "position": "FOUNDATION"
     },
     {
       "house": "High House Words",
@@ -86,135 +117,122 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "FOUNDATION"
-    },
-    {
-      "house": "High House War",
-      "title": "The Army",
-      "reversed": false,
-      "confidence": 0.367,
-      "scores": {
-        "High House War": 0.367,
-        "High House Coin": 0.243,
-        "High House Shadow": 0.069,
-        "High House Life": 0.083,
-        "High House Iron": 0.133,
-        "High House Words": 0.227,
-        "High House Chains": 0.262
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.63
-      },
-      "article": {
-        "title": "Are We Closer Than We Think to World War III?",
-        "url": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
-        "source": "nyt",
-        "full_text": null
-      },
       "position": "WILD"
-    },
-    {
-      "house": "High House Chains",
-      "title": "The Knight",
-      "reversed": true,
-      "confidence": 0.343,
-      "scores": {
-        "High House War": -0.022,
-        "High House Coin": 0.328,
-        "High House Shadow": 0.215,
-        "High House Life": 0.083,
-        "High House Iron": 0.07,
-        "High House Words": 0.259,
-        "High House Chains": 0.343
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.517,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.94
-      },
-      "article": {
-        "title": "Trump Administration Hits International Criminal Court With Severe Sanctions",
-        "url": "https://www.nytimes.com/2026/10/09/us/politics/trump-international-criminal-court-sanctions.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "WILD"
-    },
-    {
-      "house": "High House Coin",
-      "title": "The King",
-      "reversed": false,
-      "confidence": 0.339,
-      "scores": {
-        "High House War": 0.052,
-        "High House Coin": 0.339,
-        "High House Shadow": 0.124,
-        "High House Life": 0.247,
-        "High House Iron": 0.131,
-        "High House Words": -0.018,
-        "High House Chains": 0.109
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.998
-      },
-      "article": {
-        "title": "Trump\u2019s Nvidia Move Heralds a New Front in Economic Intervention",
-        "url": "https://www.nytimes.com/2026/11/24/business/economy/trump-nvidia-national-security-us-economics.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "EMERGING"
     },
     {
       "house": "High House Iron",
       "title": "The Merchant",
       "reversed": false,
-      "confidence": 0.316,
+      "confidence": 0.376,
       "scores": {
-        "High House War": 0.023,
-        "High House Coin": 0.143,
-        "High House Shadow": 0.166,
-        "High House Life": 0.109,
-        "High House Iron": 0.316,
-        "High House Words": 0.117,
-        "High House Chains": 0.116
+        "High House War": 0.157,
+        "High House Coin": 0.129,
+        "High House Shadow": 0.156,
+        "High House Life": 0.18,
+        "High House Iron": 0.376,
+        "High House Words": 0.293,
+        "High House Chains": 0.206
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
         "sentiment": "POSITIVE",
-        "sentiment_score": 0.925
+        "sentiment_score": 0.999
       },
       "article": {
-        "title": "What Taiwan Can Teach America About Building a Chip Industry",
-        "url": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html",
+        "title": "India advances global tech diplomacy, cooperation through Technology Dialogue 2026",
+        "url": "https://www.socialnews.xyz/2026/12/03/india-advances-global-tech-diplomacy-cooperation-through-technology-dialogue-2026",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "WILD"
+    },
+    {
+      "house": "High House War",
+      "title": "The Army",
+      "reversed": false,
+      "confidence": 0.363,
+      "scores": {
+        "High House War": 0.363,
+        "High House Coin": 0.203,
+        "High House Shadow": 0.202,
+        "High House Life": 0.049,
+        "High House Iron": 0.034,
+        "High House Words": 0.218,
+        "High House Chains": 0.135
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.879
+      },
+      "article": {
+        "title": "Report reveals the true scale of US military losses in the battle for the Strait of Hormuz",
+        "url": "https://www.ynetnews.com/article/bkifxcayqx",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "EMERGING"
+    },
+    {
+      "house": "High House Chains",
+      "title": "The Knight",
+      "reversed": false,
+      "confidence": 0.279,
+      "scores": {
+        "High House War": 0.228,
+        "High House Coin": 0.173,
+        "High House Shadow": 0.157,
+        "High House Life": 0.04,
+        "High House Iron": 0.021,
+        "High House Words": 0.232,
+        "High House Chains": 0.279
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.904
+      },
+      "article": {
+        "title": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
+        "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
         "source": "nyt",
         "full_text": null
       },
       "position": "WANING"
     }
   ],
-  "relationships": [],
-  "house_trends": {
-    "High House Life": {
-      "trend": "rising",
-      "trend_ratio": 1.394,
-      "source": "gdelt_volume"
+  "relationships": [
+    {
+      "house_a": "High House Coin",
+      "house_b": "High House Iron",
+      "actor_a": "IRAN",
+      "actor_b": "INDIA",
+      "relationship": "neutral",
+      "goldstein_avg": -1.033,
+      "confidence": 0.52,
+      "source": "gdelt_tone"
     },
+    {
+      "house_a": "High House Coin",
+      "house_b": "High House Chains",
+      "actor_a": "IRAN",
+      "actor_b": "UKRAINE",
+      "relationship": "opposed",
+      "goldstein_avg": -2.974,
+      "confidence": 0.52,
+      "source": "gdelt_tone"
+    }
+  ],
+  "house_trends": {
     "High House War": {
-      "trend": "stable",
-      "trend_ratio": 1.045,
+      "trend": "rising",
+      "trend_ratio": 1.275,
       "source": "gdelt_volume"
     }
   }
