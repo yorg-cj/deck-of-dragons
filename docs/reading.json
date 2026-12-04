@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "cards": [
     {
       "house": "High House Shadow",
@@ -31,32 +31,30 @@
       "position": "CENTER"
     },
     {
-      "house": "High House Coin",
-      "title": "The King",
-      "reversed": true,
-      "confidence": 0.411,
+      "house": "High House Iron",
+      "title": "The Merchant",
+      "reversed": false,
+      "confidence": 0.471,
       "scores": {
-        "High House War": 0.094,
-        "High House Coin": 0.411,
-        "High House Shadow": 0.212,
-        "High House Life": -0.046,
-        "High House Iron": 0.138,
-        "High House Words": 0.155,
-        "High House Chains": 0.251
+        "High House War": 0.233,
+        "High House Coin": 0.238,
+        "High House Shadow": 0.07,
+        "High House Life": 0.029,
+        "High House Iron": 0.471,
+        "High House Words": 0.015,
+        "High House Chains": 0.083
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.7,
-        "matched_signals": [
-          "sanction"
-        ],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 1.0
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.998
       },
       "article": {
-        "title": "\"Dominoes falling for Iranian regime\": US Treasury chief Scott Bessent says sanctions decimated Iran's economy",
-        "url": "https://www.aninews.in/news/world/us/dominoes-falling-for-iranian-regime-us-treasury-chief-scott-bessent-says-sanctions-decimated-irans-economy16020261203020926",
-        "source": "worldnews",
+        "title": "U.S. Manufacturing Shows Signs of a Rebound Thanks to the A.I. Build-Out",
+        "url": "https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html",
+        "source": "nyt",
         "full_text": null
       },
       "position": "ASCENDING"
@@ -91,6 +89,35 @@
       "position": "FOUNDATION"
     },
     {
+      "house": "High House Coin",
+      "title": "The King",
+      "reversed": false,
+      "confidence": 0.388,
+      "scores": {
+        "High House War": 0.164,
+        "High House Coin": 0.388,
+        "High House Shadow": 0.172,
+        "High House Life": 0.178,
+        "High House Iron": 0.119,
+        "High House Words": 0.093,
+        "High House Chains": 0.275
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.915
+      },
+      "article": {
+        "title": "Getting the Ghana sovereign wealth fund right: lessons for the MIIF-GIIF merger",
+        "url": "https://www.ghanamma.com/2026/12/04/getting-the-ghana-sovereign-wealth-fund-right-lessons-for-the-miif-giif-merger",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "WILD"
+    },
+    {
       "house": "High House Words",
       "title": "The Weaver",
       "reversed": true,
@@ -120,58 +147,29 @@
       "position": "WILD"
     },
     {
-      "house": "High House Iron",
-      "title": "The Merchant",
+      "house": "High House War",
+      "title": "The Army",
       "reversed": false,
-      "confidence": 0.376,
+      "confidence": 0.362,
       "scores": {
-        "High House War": 0.157,
-        "High House Coin": 0.129,
-        "High House Shadow": 0.156,
-        "High House Life": 0.18,
-        "High House Iron": 0.376,
-        "High House Words": 0.293,
-        "High House Chains": 0.206
+        "High House War": 0.362,
+        "High House Coin": 0.31,
+        "High House Shadow": 0.197,
+        "High House Life": 0.045,
+        "High House Iron": 0.15,
+        "High House Words": 0.274,
+        "High House Chains": 0.291
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
         "sentiment": "POSITIVE",
-        "sentiment_score": 0.999
+        "sentiment_score": 0.945
       },
       "article": {
-        "title": "India advances global tech diplomacy, cooperation through Technology Dialogue 2026",
-        "url": "https://www.socialnews.xyz/2026/12/03/india-advances-global-tech-diplomacy-cooperation-through-technology-dialogue-2026",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "WILD"
-    },
-    {
-      "house": "High House War",
-      "title": "The Army",
-      "reversed": false,
-      "confidence": 0.363,
-      "scores": {
-        "High House War": 0.363,
-        "High House Coin": 0.203,
-        "High House Shadow": 0.202,
-        "High House Life": 0.049,
-        "High House Iron": 0.034,
-        "High House Words": 0.218,
-        "High House Chains": 0.135
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.879
-      },
-      "article": {
-        "title": "Report reveals the true scale of US military losses in the battle for the Strait of Hormuz",
-        "url": "https://www.ynetnews.com/article/bkifxcayqx",
+        "title": "NATO industry shifting to war footing \u2013 Russian diplomat",
+        "url": "https://rt-english.com/russia/649700-nato-industry-shifting-war-footing",
         "source": "worldnews",
         "full_text": null
       },
@@ -180,60 +178,33 @@
     {
       "house": "High House Chains",
       "title": "The Knight",
-      "reversed": false,
-      "confidence": 0.279,
+      "reversed": true,
+      "confidence": 0.343,
       "scores": {
-        "High House War": 0.228,
-        "High House Coin": 0.173,
-        "High House Shadow": 0.157,
-        "High House Life": 0.04,
-        "High House Iron": 0.021,
-        "High House Words": 0.232,
-        "High House Chains": 0.279
+        "High House War": -0.022,
+        "High House Coin": 0.328,
+        "High House Shadow": 0.215,
+        "High House Life": 0.083,
+        "High House Iron": 0.07,
+        "High House Words": 0.259,
+        "High House Chains": 0.343
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.517,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.904
+        "sentiment_score": 0.94
       },
       "article": {
-        "title": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
-        "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
+        "title": "Trump Administration Hits International Criminal Court With Severe Sanctions",
+        "url": "https://www.nytimes.com/2026/10/09/us/politics/trump-international-criminal-court-sanctions.html",
         "source": "nyt",
         "full_text": null
       },
       "position": "WANING"
     }
   ],
-  "relationships": [
-    {
-      "house_a": "High House Coin",
-      "house_b": "High House Iron",
-      "actor_a": "IRAN",
-      "actor_b": "INDIA",
-      "relationship": "neutral",
-      "goldstein_avg": -1.033,
-      "confidence": 0.52,
-      "source": "gdelt_tone"
-    },
-    {
-      "house_a": "High House Coin",
-      "house_b": "High House Chains",
-      "actor_a": "IRAN",
-      "actor_b": "UKRAINE",
-      "relationship": "opposed",
-      "goldstein_avg": -2.974,
-      "confidence": 0.52,
-      "source": "gdelt_tone"
-    }
-  ],
-  "house_trends": {
-    "High House War": {
-      "trend": "rising",
-      "trend_ratio": 1.275,
-      "source": "gdelt_volume"
-    }
-  }
+  "relationships": [],
+  "house_trends": {}
 }
