@@ -1,6 +1,35 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "cards": [
+    {
+      "house": "High House Life",
+      "title": "The King",
+      "reversed": true,
+      "confidence": 0.509,
+      "scores": {
+        "High House War": 0.031,
+        "High House Coin": 0.127,
+        "High House Shadow": 0.036,
+        "High House Life": 0.509,
+        "High House Iron": 0.039,
+        "High House Words": 0.136,
+        "High House Chains": 0.148
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.533,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.969
+      },
+      "article": {
+        "title": "The climate crisis is devastating lives across the world. Help us make a difference",
+        "url": "https://www.theguardian.com/society/2026/dec/04/climate-crisis-charity-appeal-2026",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "CENTER"
+    },
     {
       "house": "High House Shadow",
       "title": "The Knight",
@@ -28,7 +57,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "CENTER"
+      "position": "ASCENDING"
     },
     {
       "house": "High House Iron",
@@ -57,61 +86,32 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "ASCENDING"
-    },
-    {
-      "house": "High House Life",
-      "title": "The King",
-      "reversed": false,
-      "confidence": 0.392,
-      "scores": {
-        "High House War": 0.147,
-        "High House Coin": 0.112,
-        "High House Shadow": 0.237,
-        "High House Life": 0.392,
-        "High House Iron": 0.059,
-        "High House Words": 0.214,
-        "High House Chains": 0.155
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.731
-      },
-      "article": {
-        "title": "Global: Vital support for organisations filling healthcare gaps \u2018cut and conditioned\u2019 as authoritarian practices spread \u2013 New Report",
-        "url": "https://www.amnesty.org/en/latest/news/2026/12/support-for-organisations-filling-healthcare-gaps-cut-and-conditioned",
-        "source": "worldnews",
-        "full_text": null
-      },
       "position": "FOUNDATION"
     },
     {
       "house": "High House Coin",
       "title": "The King",
       "reversed": false,
-      "confidence": 0.388,
+      "confidence": 0.44,
       "scores": {
-        "High House War": 0.164,
-        "High House Coin": 0.388,
-        "High House Shadow": 0.172,
-        "High House Life": 0.178,
-        "High House Iron": 0.119,
-        "High House Words": 0.093,
-        "High House Chains": 0.275
+        "High House War": 0.14,
+        "High House Coin": 0.44,
+        "High House Shadow": 0.202,
+        "High House Life": 0.156,
+        "High House Iron": 0.113,
+        "High House Words": 0.181,
+        "High House Chains": 0.329
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.915
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.902
       },
       "article": {
-        "title": "Getting the Ghana sovereign wealth fund right: lessons for the MIIF-GIIF merger",
-        "url": "https://www.ghanamma.com/2026/12/04/getting-the-ghana-sovereign-wealth-fund-right-lessons-for-the-miif-giif-merger",
+        "title": "The Risks of Canada\u2019s Deepening Financial Ties With China",
+        "url": "https://www.theepochtimes.com/opinion/the-risks-of-canadas-deepening-financial-ties-with-china-do-you-like-this-personality-6131579",
         "source": "worldnews",
         "full_text": null
       },
@@ -149,31 +149,31 @@
     {
       "house": "High House War",
       "title": "The Army",
-      "reversed": false,
-      "confidence": 0.362,
+      "reversed": true,
+      "confidence": 0.356,
       "scores": {
-        "High House War": 0.362,
-        "High House Coin": 0.31,
-        "High House Shadow": 0.197,
-        "High House Life": 0.045,
-        "High House Iron": 0.15,
-        "High House Words": 0.274,
-        "High House Chains": 0.291
+        "High House War": 0.356,
+        "High House Coin": 0.057,
+        "High House Shadow": 0.186,
+        "High House Life": 0.044,
+        "High House Iron": 0.126,
+        "High House Words": 0.136,
+        "High House Chains": 0.072
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.549,
         "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.945
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.999
       },
       "article": {
-        "title": "NATO industry shifting to war footing \u2013 Russian diplomat",
-        "url": "https://rt-english.com/russia/649700-nato-industry-shifting-war-footing",
-        "source": "worldnews",
+        "title": "Iowa\u2019s Toxic Explosion",
+        "url": "https://www.nytimes.com/2026/11/24/climate/iowas-toxic-explosion.html",
+        "source": "nyt",
         "full_text": null
       },
-      "position": "EMERGING"
+      "position": "WANING"
     },
     {
       "house": "High House Chains",
@@ -202,9 +202,20 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WANING"
+      "position": "EMERGING"
     }
   ],
   "relationships": [],
-  "house_trends": {}
+  "house_trends": {
+    "High House Life": {
+      "trend": "falling",
+      "trend_ratio": 0.0,
+      "source": "gdelt_volume"
+    },
+    "High House War": {
+      "trend": "falling",
+      "trend_ratio": 0.699,
+      "source": "gdelt_volume"
+    }
+  }
 }
