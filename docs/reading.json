@@ -1,35 +1,6 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "cards": [
-    {
-      "house": "High House Life",
-      "title": "The King",
-      "reversed": true,
-      "confidence": 0.509,
-      "scores": {
-        "High House War": 0.031,
-        "High House Coin": 0.127,
-        "High House Shadow": 0.036,
-        "High House Life": 0.509,
-        "High House Iron": 0.039,
-        "High House Words": 0.136,
-        "High House Chains": 0.148
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.533,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.969
-      },
-      "article": {
-        "title": "The climate crisis is devastating lives across the world. Help us make a difference",
-        "url": "https://www.theguardian.com/society/2026/dec/04/climate-crisis-charity-appeal-2026",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "CENTER"
-    },
     {
       "house": "High House Shadow",
       "title": "The Knight",
@@ -57,7 +28,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "ASCENDING"
+      "position": "CENTER"
     },
     {
       "house": "High House Iron",
@@ -86,36 +57,65 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "FOUNDATION"
+      "position": "ASCENDING"
     },
     {
       "house": "High House Coin",
       "title": "The King",
-      "reversed": false,
-      "confidence": 0.44,
+      "reversed": true,
+      "confidence": 0.413,
       "scores": {
-        "High House War": 0.14,
-        "High House Coin": 0.44,
-        "High House Shadow": 0.202,
-        "High House Life": 0.156,
-        "High House Iron": 0.113,
-        "High House Words": 0.181,
-        "High House Chains": 0.329
+        "High House War": 0.373,
+        "High House Coin": 0.413,
+        "High House Shadow": 0.239,
+        "High House Life": 0.253,
+        "High House Iron": 0.054,
+        "High House Words": 0.23,
+        "High House Chains": 0.408
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.546,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.993
+      },
+      "article": {
+        "title": "The world funds war, at the cost of human security",
+        "url": "https://dailypioneer.com/opinion/the-world-funds-war-at-the-cost-of-human-security",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "WANING"
+    },
+    {
+      "house": "High House Life",
+      "title": "The King",
+      "reversed": false,
+      "confidence": 0.383,
+      "scores": {
+        "High House War": 0.089,
+        "High House Coin": 0.142,
+        "High House Shadow": 0.022,
+        "High House Life": 0.383,
+        "High House Iron": 0.14,
+        "High House Words": 0.043,
+        "High House Chains": 0.203
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.902
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.97
       },
       "article": {
-        "title": "The Risks of Canada\u2019s Deepening Financial Ties With China",
-        "url": "https://www.theepochtimes.com/opinion/the-risks-of-canadas-deepening-financial-ties-with-china-do-you-like-this-personality-6131579",
-        "source": "worldnews",
+        "title": "Here\u2019s Where People and Nature Are Thriving Together",
+        "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
+        "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "FOUNDATION"
     },
     {
       "house": "High House Words",
@@ -173,7 +173,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WANING"
+      "position": "WILD"
     },
     {
       "house": "High House Chains",
@@ -207,14 +207,9 @@
   ],
   "relationships": [],
   "house_trends": {
-    "High House Life": {
+    "High House Coin": {
       "trend": "falling",
-      "trend_ratio": 0.0,
-      "source": "gdelt_volume"
-    },
-    "High House War": {
-      "trend": "falling",
-      "trend_ratio": 0.699,
+      "trend_ratio": 0.148,
       "source": "gdelt_volume"
     }
   }
