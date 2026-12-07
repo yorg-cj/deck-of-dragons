@@ -1,92 +1,94 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "cards": [
     {
-      "house": "High House Shadow",
-      "title": "The Knight",
+      "house": "High House Coin",
+      "title": "The King",
       "reversed": true,
-      "confidence": 0.495,
+      "confidence": 0.435,
       "scores": {
-        "High House War": 0.075,
-        "High House Coin": 0.244,
-        "High House Shadow": 0.495,
-        "High House Life": 0.22,
-        "High House Iron": 0.266,
-        "High House Words": 0.167,
-        "High House Chains": 0.129
+        "High House War": 0.079,
+        "High House Coin": 0.435,
+        "High House Shadow": 0.39,
+        "High House Life": 0.094,
+        "High House Iron": 0.201,
+        "High House Words": 0.299,
+        "High House Chains": 0.242
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.545,
-        "matched_signals": [],
+        "confidence": 0.7,
+        "matched_signals": [
+          "sanction"
+        ],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.992
+        "sentiment_score": 0.99
       },
       "article": {
-        "title": "Silicon Valley\u2019s Spying Problem Goes Beyond Nvidia",
-        "url": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
-        "source": "nyt",
+        "title": "Trump is embracing crypto \u2013 an industry that undermines America\u2019s diplomatic prowess",
+        "url": "https://theconversation.com/trump-is-embracing-crypto-an-industry-that-undermines-americas-diplomatic-prowess-291636",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "CENTER"
     },
     {
-      "house": "High House Iron",
-      "title": "The Merchant",
+      "house": "High House Shadow",
+      "title": "The Knight",
       "reversed": false,
-      "confidence": 0.471,
+      "confidence": 0.435,
       "scores": {
-        "High House War": 0.233,
-        "High House Coin": 0.238,
-        "High House Shadow": 0.07,
-        "High House Life": 0.029,
-        "High House Iron": 0.471,
-        "High House Words": 0.015,
-        "High House Chains": 0.083
+        "High House War": 0.055,
+        "High House Coin": 0.205,
+        "High House Shadow": 0.435,
+        "High House Life": 0.194,
+        "High House Iron": 0.194,
+        "High House Words": 0.141,
+        "High House Chains": 0.101
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
         "sentiment": "POSITIVE",
-        "sentiment_score": 0.998
+        "sentiment_score": 0.665
       },
       "article": {
-        "title": "U.S. Manufacturing Shows Signs of a Rebound Thanks to the A.I. Build-Out",
-        "url": "https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html",
+        "title": "The Real Significance of the Nvidia Spy Scandal",
+        "url": "https://www.nytimes.com/2026/12/03/opinion/nvidia-spy-scandal-china.html",
         "source": "nyt",
         "full_text": null
       },
       "position": "ASCENDING"
     },
     {
-      "house": "High House Coin",
-      "title": "The King",
+      "house": "High House Iron",
+      "title": "The Merchant",
       "reversed": true,
-      "confidence": 0.413,
+      "confidence": 0.401,
       "scores": {
-        "High House War": 0.373,
-        "High House Coin": 0.413,
-        "High House Shadow": 0.239,
-        "High House Life": 0.253,
-        "High House Iron": 0.054,
-        "High House Words": 0.23,
-        "High House Chains": 0.408
+        "High House War": 0.038,
+        "High House Coin": 0.199,
+        "High House Shadow": 0.336,
+        "High House Life": 0.164,
+        "High House Iron": 0.401,
+        "High House Words": 0.113,
+        "High House Chains": 0.044
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.546,
+        "confidence": 0.543,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.993
+        "sentiment_score": 0.986
       },
       "article": {
-        "title": "The world funds war, at the cost of human security",
-        "url": "https://dailypioneer.com/opinion/the-world-funds-war-at-the-cost-of-human-security",
-        "source": "worldnews",
+        "title": "Fact-Checking Trump\u2019s Statements on Nvidia\u2019s Chips, A.I. and Data Centers",
+        "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
+        "source": "nyt",
         "full_text": null
       },
-      "position": "WANING"
+      "position": "FOUNDATION"
     },
     {
       "house": "High House Life",
@@ -115,7 +117,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "FOUNDATION"
+      "position": "WILD"
     },
     {
       "house": "High House Words",
@@ -144,7 +146,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "EMERGING"
     },
     {
       "house": "High House War",
@@ -173,43 +175,35 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
-    },
-    {
-      "house": "High House Chains",
-      "title": "The Knight",
-      "reversed": true,
-      "confidence": 0.343,
-      "scores": {
-        "High House War": -0.022,
-        "High House Coin": 0.328,
-        "High House Shadow": 0.215,
-        "High House Life": 0.083,
-        "High House Iron": 0.07,
-        "High House Words": 0.259,
-        "High House Chains": 0.343
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.517,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.94
-      },
-      "article": {
-        "title": "Trump Administration Hits International Criminal Court With Severe Sanctions",
-        "url": "https://www.nytimes.com/2026/10/09/us/politics/trump-international-criminal-court-sanctions.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "EMERGING"
+      "position": "WANING"
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "house_a": "High House Coin",
+      "house_b": "High House Shadow",
+      "actor_a": "AMERICA",
+      "actor_b": "THE NVIDIA SPY SCANDAL",
+      "relationship": "neutral",
+      "goldstein_avg": -0.572,
+      "confidence": 0.21,
+      "source": "gdelt_tone"
+    },
+    {
+      "house_a": "High House Coin",
+      "house_b": "High House War",
+      "actor_a": "AMERICA",
+      "actor_b": "IOWA",
+      "relationship": "neutral",
+      "goldstein_avg": -0.202,
+      "confidence": 0.21,
+      "source": "gdelt_tone"
+    }
+  ],
   "house_trends": {
     "High House Coin": {
       "trend": "falling",
-      "trend_ratio": 0.148,
+      "trend_ratio": 0.115,
       "source": "gdelt_volume"
     }
   }
