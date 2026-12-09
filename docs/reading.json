@@ -1,63 +1,34 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "cards": [
     {
       "house": "High House Shadow",
       "title": "The Knight",
-      "reversed": true,
-      "confidence": 0.48,
-      "scores": {
-        "High House War": 0.157,
-        "High House Coin": 0.151,
-        "High House Shadow": 0.48,
-        "High House Life": 0.219,
-        "High House Iron": 0.24,
-        "High House Words": 0.259,
-        "High House Chains": 0.142
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.547,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.994
-      },
-      "article": {
-        "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
-        "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "CENTER"
-    },
-    {
-      "house": "High House War",
-      "title": "The Army",
       "reversed": false,
-      "confidence": 0.416,
+      "confidence": 0.502,
       "scores": {
-        "High House War": 0.416,
-        "High House Coin": 0.135,
-        "High House Shadow": 0.21,
-        "High House Life": 0.117,
-        "High House Iron": 0.104,
-        "High House Words": 0.249,
-        "High House Chains": 0.208
+        "High House War": 0.119,
+        "High House Coin": 0.106,
+        "High House Shadow": 0.502,
+        "High House Life": 0.008,
+        "High House Iron": 0.156,
+        "High House Words": 0.231,
+        "High House Chains": 0.1
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.825
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.977
       },
       "article": {
-        "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-        "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+        "title": "American Spycraft Has Always Been a Rich Man\u2019s Game",
+        "url": "https://www.nytimes.com/2026/12/09/books/review/henry-r-schlesigner-the-age-of-amateurs.html",
         "source": "nyt",
         "full_text": null
       },
-      "position": "ASCENDING"
+      "position": "CENTER"
     },
     {
       "house": "High House Iron",
@@ -86,7 +57,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "FOUNDATION"
+      "position": "ASCENDING"
     },
     {
       "house": "High House Life",
@@ -115,7 +86,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "FOUNDATION"
     },
     {
       "house": "High House Words",
@@ -147,30 +118,59 @@
       "position": "WILD"
     },
     {
-      "house": "High House Chains",
-      "title": "The Knight",
+      "house": "High House War",
+      "title": "The Army",
       "reversed": true,
-      "confidence": 0.269,
+      "confidence": 0.356,
       "scores": {
-        "High House War": 0.131,
-        "High House Coin": 0.211,
-        "High House Shadow": 0.165,
-        "High House Life": 0.14,
-        "High House Iron": 0.056,
-        "High House Words": 0.223,
-        "High House Chains": 0.269
+        "High House War": 0.356,
+        "High House Coin": 0.057,
+        "High House Shadow": 0.186,
+        "High House Life": 0.044,
+        "High House Iron": 0.126,
+        "High House Words": 0.136,
+        "High House Chains": 0.072
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.54,
+        "confidence": 0.549,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.982
+        "sentiment_score": 0.999
       },
       "article": {
-        "title": "UN succession deadlock looms as Guterres prepares to leave",
-        "url": "https://islandsbusiness.com/news-break/un-succession-deadlock-looms-as-guterres-prepares-to-leave",
-        "source": "worldnews",
+        "title": "Iowa\u2019s Toxic Explosion",
+        "url": "https://www.nytimes.com/2026/11/24/climate/iowas-toxic-explosion.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "WILD"
+    },
+    {
+      "house": "High House Chains",
+      "title": "The Knight",
+      "reversed": true,
+      "confidence": 0.349,
+      "scores": {
+        "High House War": 0.205,
+        "High House Coin": 0.25,
+        "High House Shadow": 0.155,
+        "High House Life": 0.084,
+        "High House Iron": 0.094,
+        "High House Words": 0.265,
+        "High House Chains": 0.349
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.535,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.973
+      },
+      "article": {
+        "title": "Resurrecting a Bygone Era",
+        "url": "https://www.nytimes.com/2026/12/08/special-series/britain-empire-history-us-china.html",
+        "source": "nyt",
         "full_text": null
       },
       "position": "EMERGING"
@@ -179,26 +179,28 @@
       "house": "High House Coin",
       "title": "The King",
       "reversed": true,
-      "confidence": 0.267,
+      "confidence": 0.286,
       "scores": {
-        "High House War": 0.115,
-        "High House Coin": 0.267,
-        "High House Shadow": 0.148,
-        "High House Life": -0.028,
-        "High House Iron": 0.228,
-        "High House Words": 0.078,
-        "High House Chains": 0.037
+        "High House War": 0.106,
+        "High House Coin": 0.286,
+        "High House Shadow": 0.205,
+        "High House Life": -0.01,
+        "High House Iron": 0.093,
+        "High House Words": 0.202,
+        "High House Chains": 0.205
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.549,
-        "matched_signals": [],
+        "confidence": 0.7,
+        "matched_signals": [
+          "sanction"
+        ],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.997
+        "sentiment_score": 0.99
       },
       "article": {
-        "title": "ASX set to decline, Wall Street wobbles ahead of Fed decision",
-        "url": "https://www.brisbanetimes.com.au/business/markets/asx-set-to-decline-wall-street-wobbles-ahead-of-fed-decision-20261209-p61kvz.html",
+        "title": "US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'",
+        "url": "https://www.foxnews.com/world/us-targets-iran-oil-network-tied-zelenskyy-foe-accused-kyiv-serving-uncle-sam",
         "source": "worldnews",
         "full_text": null
       },
@@ -206,16 +208,5 @@
     }
   ],
   "relationships": [],
-  "house_trends": {
-    "High House War": {
-      "trend": "rising",
-      "trend_ratio": 1.542,
-      "source": "gdelt_volume"
-    },
-    "High House Coin": {
-      "trend": "rising",
-      "trend_ratio": 4.129,
-      "source": "gdelt_volume"
-    }
-  }
+  "house_trends": {}
 }
