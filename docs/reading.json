@@ -33,28 +33,28 @@
     {
       "house": "High House Iron",
       "title": "The Merchant",
-      "reversed": true,
-      "confidence": 0.401,
+      "reversed": false,
+      "confidence": 0.414,
       "scores": {
-        "High House War": 0.038,
-        "High House Coin": 0.199,
-        "High House Shadow": 0.336,
-        "High House Life": 0.164,
-        "High House Iron": 0.401,
-        "High House Words": 0.113,
-        "High House Chains": 0.044
+        "High House War": -0.0,
+        "High House Coin": 0.159,
+        "High House Shadow": 0.072,
+        "High House Life": 0.118,
+        "High House Iron": 0.414,
+        "High House Words": -0.063,
+        "High House Chains": 0.048
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.543,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.986
+        "sentiment_score": 0.936
       },
       "article": {
-        "title": "Fact-Checking Trump\u2019s Statements on Nvidia\u2019s Chips, A.I. and Data Centers",
-        "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
-        "source": "nyt",
+        "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/12/nvidia-vs-taiwan-semiconductor-manufacturing-which-artificial-intelligence-stock-is-a-better-buy-for-2027",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "ASCENDING"
@@ -118,35 +118,6 @@
       "position": "WILD"
     },
     {
-      "house": "High House Coin",
-      "title": "The King",
-      "reversed": false,
-      "confidence": 0.367,
-      "scores": {
-        "High House War": 0.247,
-        "High House Coin": 0.367,
-        "High House Shadow": 0.179,
-        "High House Life": 0.059,
-        "High House Iron": 0.127,
-        "High House Words": 0.15,
-        "High House Chains": 0.267
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.95
-      },
-      "article": {
-        "title": "OPEC+\u2019s New Equation: Russia, Iran and China\u2019s Oil Leverage",
-        "url": "https://www.ghanamma.com/2026/12/11/opecs-new-equation-russia-iran-and-chinas-oil-leverage",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "WANING"
-    },
-    {
       "house": "High House Chains",
       "title": "The Knight",
       "reversed": true,
@@ -176,6 +147,35 @@
       "position": "WILD"
     },
     {
+      "house": "High House Coin",
+      "title": "The King",
+      "reversed": false,
+      "confidence": 0.322,
+      "scores": {
+        "High House War": 0.121,
+        "High House Coin": 0.322,
+        "High House Shadow": 0.156,
+        "High House Life": 0.032,
+        "High House Iron": 0.113,
+        "High House Words": 0.123,
+        "High House Chains": 0.266
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.881
+      },
+      "article": {
+        "title": "Morning Agenda: A Tale of Two Silicon Valleys",
+        "url": "https://news.blogs.nytimes.com/2016/05/18/morning-agenda-a-tale-of-two-silicon-valleys/",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "EMERGING"
+    },
+    {
       "house": "High House War",
       "title": "The Army",
       "reversed": false,
@@ -202,14 +202,14 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "EMERGING"
+      "position": "WANING"
     }
   ],
   "relationships": [],
   "house_trends": {
-    "High House Coin": {
-      "trend": "falling",
-      "trend_ratio": 0.671,
+    "High House War": {
+      "trend": "rising",
+      "trend_ratio": 1.421,
       "source": "gdelt_volume"
     }
   }
