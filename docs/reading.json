@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "cards": [
     {
       "house": "High House Shadow",
@@ -31,35 +31,6 @@
       "position": "CENTER"
     },
     {
-      "house": "High House Coin",
-      "title": "The Throne",
-      "reversed": true,
-      "confidence": 0.418,
-      "scores": {
-        "High House War": 0.036,
-        "High House Coin": 0.418,
-        "High House Shadow": 0.052,
-        "High House Life": 0.028,
-        "High House Iron": 0.014,
-        "High House Words": 0.018,
-        "High House Chains": 0.166
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.536,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.974
-      },
-      "article": {
-        "title": "Warsh\u2019s New Challenge",
-        "url": "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "ASCENDING"
-    },
-    {
       "house": "High House Iron",
       "title": "The Merchant",
       "reversed": true,
@@ -86,7 +57,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "FOUNDATION"
+      "position": "ASCENDING"
     },
     {
       "house": "High House Life",
@@ -115,7 +86,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "FOUNDATION"
     },
     {
       "house": "High House Words",
@@ -147,30 +118,30 @@
       "position": "WILD"
     },
     {
-      "house": "High House War",
-      "title": "The Army",
-      "reversed": true,
-      "confidence": 0.349,
+      "house": "High House Coin",
+      "title": "The King",
+      "reversed": false,
+      "confidence": 0.367,
       "scores": {
-        "High House War": 0.349,
-        "High House Coin": 0.122,
-        "High House Shadow": 0.266,
-        "High House Life": 0.14,
-        "High House Iron": 0.047,
-        "High House Words": 0.193,
-        "High House Chains": 0.199
+        "High House War": 0.247,
+        "High House Coin": 0.367,
+        "High House Shadow": 0.179,
+        "High House Life": 0.059,
+        "High House Iron": 0.127,
+        "High House Words": 0.15,
+        "High House Chains": 0.267
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.547,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.995
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.95
       },
       "article": {
-        "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
-        "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-        "source": "nyt",
+        "title": "OPEC+\u2019s New Equation: Russia, Iran and China\u2019s Oil Leverage",
+        "url": "https://www.ghanamma.com/2026/12/11/opecs-new-equation-russia-iran-and-chinas-oil-leverage",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "WANING"
@@ -179,26 +150,55 @@
       "house": "High House Chains",
       "title": "The Knight",
       "reversed": true,
-      "confidence": 0.343,
+      "confidence": 0.323,
       "scores": {
-        "High House War": -0.022,
-        "High House Coin": 0.328,
-        "High House Shadow": 0.215,
-        "High House Life": 0.083,
-        "High House Iron": 0.07,
-        "High House Words": 0.259,
-        "High House Chains": 0.343
+        "High House War": 0.268,
+        "High House Coin": 0.193,
+        "High House Shadow": 0.244,
+        "High House Life": 0.146,
+        "High House Iron": 0.127,
+        "High House Words": 0.233,
+        "High House Chains": 0.323
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.517,
+        "confidence": 0.543,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.94
+        "sentiment_score": 0.987
       },
       "article": {
-        "title": "Trump Administration Hits International Criminal Court With Severe Sanctions",
-        "url": "https://www.nytimes.com/2026/10/09/us/politics/trump-international-criminal-court-sanctions.html",
+        "title": "U.N. Fails to Regulate Lethal Autonomous Weapons, but Plans to Try Again",
+        "url": "https://www.nytimes.com/2026/11/21/world/europe/un-lethal-autonomous-weapons.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "WILD"
+    },
+    {
+      "house": "High House War",
+      "title": "The Army",
+      "reversed": false,
+      "confidence": 0.298,
+      "scores": {
+        "High House War": 0.298,
+        "High House Coin": 0.242,
+        "High House Shadow": 0.288,
+        "High House Life": 0.171,
+        "High House Iron": 0.002,
+        "High House Words": 0.286,
+        "High House Chains": 0.217
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.926
+      },
+      "article": {
+        "title": "DealBook Groundbreakers Tell What Is On Their Minds",
+        "url": "https://www.nytimes.com/2026/11/24/business/dealbook/dealbook-summit-groundbreakers.html",
         "source": "nyt",
         "full_text": null
       },
@@ -207,9 +207,9 @@
   ],
   "relationships": [],
   "house_trends": {
-    "High House War": {
+    "High House Coin": {
       "trend": "falling",
-      "trend_ratio": 0.81,
+      "trend_ratio": 0.671,
       "source": "gdelt_volume"
     }
   }
