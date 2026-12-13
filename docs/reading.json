@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "cards": [
     {
       "house": "High House Shadow",
@@ -31,35 +31,6 @@
       "position": "CENTER"
     },
     {
-      "house": "High House Iron",
-      "title": "The Merchant",
-      "reversed": false,
-      "confidence": 0.414,
-      "scores": {
-        "High House War": -0.0,
-        "High House Coin": 0.159,
-        "High House Shadow": 0.072,
-        "High House Life": 0.118,
-        "High House Iron": 0.414,
-        "High House Words": -0.063,
-        "High House Chains": 0.048
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.936
-      },
-      "article": {
-        "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/12/nvidia-vs-taiwan-semiconductor-manufacturing-which-artificial-intelligence-stock-is-a-better-buy-for-2027",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "ASCENDING"
-    },
-    {
       "house": "High House Life",
       "title": "The King",
       "reversed": false,
@@ -86,7 +57,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "FOUNDATION"
+      "position": "ASCENDING"
     },
     {
       "house": "High House Words",
@@ -115,65 +86,65 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "FOUNDATION"
     },
     {
-      "house": "High House Chains",
-      "title": "The Knight",
+      "house": "High House Coin",
+      "title": "The King",
       "reversed": true,
-      "confidence": 0.323,
+      "confidence": 0.34,
       "scores": {
-        "High House War": 0.268,
-        "High House Coin": 0.193,
-        "High House Shadow": 0.244,
-        "High House Life": 0.146,
-        "High House Iron": 0.127,
-        "High House Words": 0.233,
-        "High House Chains": 0.323
+        "High House War": -0.055,
+        "High House Coin": 0.34,
+        "High House Shadow": 0.178,
+        "High House Life": 0.053,
+        "High House Iron": 0.305,
+        "High House Words": 0.069,
+        "High House Chains": 0.214
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.543,
+        "confidence": 0.542,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.987
+        "sentiment_score": 0.985
       },
       "article": {
-        "title": "U.N. Fails to Regulate Lethal Autonomous Weapons, but Plans to Try Again",
-        "url": "https://www.nytimes.com/2026/11/21/world/europe/un-lethal-autonomous-weapons.html",
-        "source": "nyt",
+        "title": "SoftBank's surging credit risks put its AI bet under scrutiny",
+        "url": "https://asia.nikkei.com/business/markets/trading-asia/softbank-s-surging-credit-risks-put-its-ai-bet-under-scrutiny",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "WILD"
     },
     {
-      "house": "High House Coin",
-      "title": "The King",
+      "house": "High House Iron",
+      "title": "The Merchant",
       "reversed": false,
-      "confidence": 0.322,
+      "confidence": 0.303,
       "scores": {
-        "High House War": 0.121,
-        "High House Coin": 0.322,
-        "High House Shadow": 0.156,
-        "High House Life": 0.032,
-        "High House Iron": 0.113,
-        "High House Words": 0.123,
-        "High House Chains": 0.266
+        "High House War": 0.042,
+        "High House Coin": 0.275,
+        "High House Shadow": 0.285,
+        "High House Life": 0.14,
+        "High House Iron": 0.303,
+        "High House Words": 0.132,
+        "High House Chains": 0.209
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
         "sentiment": "POSITIVE",
-        "sentiment_score": 0.881
+        "sentiment_score": 0.907
       },
       "article": {
-        "title": "Morning Agenda: A Tale of Two Silicon Valleys",
-        "url": "https://news.blogs.nytimes.com/2016/05/18/morning-agenda-a-tale-of-two-silicon-valleys/",
+        "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
+        "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
         "source": "nyt",
         "full_text": null
       },
-      "position": "EMERGING"
+      "position": "WILD"
     },
     {
       "house": "High House War",
@@ -203,13 +174,47 @@
         "full_text": null
       },
       "position": "WANING"
+    },
+    {
+      "house": "High House Chains",
+      "title": "The Knight",
+      "reversed": false,
+      "confidence": 0.279,
+      "scores": {
+        "High House War": 0.095,
+        "High House Coin": 0.186,
+        "High House Shadow": 0.005,
+        "High House Life": 0.202,
+        "High House Iron": 0.11,
+        "High House Words": 0.107,
+        "High House Chains": 0.279
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.554
+      },
+      "article": {
+        "title": "Uncertainty looms as 30-year Ganga Water Treaty expires",
+        "url": "https://dailypioneer.com/india/uncertainty-looms-as-30-year-ganga-water-treaty-expires",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "EMERGING"
     }
   ],
   "relationships": [],
   "house_trends": {
+    "High House Coin": {
+      "trend": "stable",
+      "trend_ratio": 0.909,
+      "source": "gdelt_volume"
+    },
     "High House War": {
-      "trend": "rising",
-      "trend_ratio": 1.421,
+      "trend": "falling",
+      "trend_ratio": 0.0,
       "source": "gdelt_volume"
     }
   }
