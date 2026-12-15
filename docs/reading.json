@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "cards": [
     {
       "house": "High House Shadow",
@@ -31,6 +31,35 @@
       "position": "CENTER"
     },
     {
+      "house": "High House Words",
+      "title": "The Weaver",
+      "reversed": true,
+      "confidence": 0.428,
+      "scores": {
+        "High House War": 0.108,
+        "High House Coin": 0.147,
+        "High House Shadow": 0.249,
+        "High House Life": 0.13,
+        "High House Iron": 0.012,
+        "High House Words": 0.428,
+        "High House Chains": 0.102
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.542,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.986
+      },
+      "article": {
+        "title": "Egypt\u2019s Journalists on Trial",
+        "url": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "ASCENDING"
+    },
+    {
       "house": "High House Life",
       "title": "The King",
       "reversed": false,
@@ -57,62 +86,33 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "ASCENDING"
-    },
-    {
-      "house": "High House Words",
-      "title": "The Weaver",
-      "reversed": true,
-      "confidence": 0.378,
-      "scores": {
-        "High House War": 0.292,
-        "High House Coin": 0.268,
-        "High House Shadow": 0.103,
-        "High House Life": 0.062,
-        "High House Iron": -0.029,
-        "High House Words": 0.378,
-        "High House Chains": 0.297
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.543,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.987
-      },
-      "article": {
-        "title": "Shock and Dread in the Gulf",
-        "url": "https://www.nytimes.com/2026/11/17/opinion/gulf-iran-israel-war.html",
-        "source": "nyt",
-        "full_text": null
-      },
       "position": "FOUNDATION"
     },
     {
       "house": "High House Coin",
       "title": "The King",
       "reversed": true,
-      "confidence": 0.34,
+      "confidence": 0.337,
       "scores": {
-        "High House War": -0.055,
-        "High House Coin": 0.34,
-        "High House Shadow": 0.178,
-        "High House Life": 0.053,
-        "High House Iron": 0.305,
-        "High House Words": 0.069,
-        "High House Chains": 0.214
+        "High House War": 0.132,
+        "High House Coin": 0.337,
+        "High House Shadow": 0.151,
+        "High House Life": 0.112,
+        "High House Iron": 0.073,
+        "High House Words": 0.169,
+        "High House Chains": 0.234
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.542,
+        "confidence": 0.54,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.985
+        "sentiment_score": 0.982
       },
       "article": {
-        "title": "SoftBank's surging credit risks put its AI bet under scrutiny",
-        "url": "https://asia.nikkei.com/business/markets/trading-asia/softbank-s-surging-credit-risks-put-its-ai-bet-under-scrutiny",
-        "source": "worldnews",
+        "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+        "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+        "source": "nyt",
         "full_text": null
       },
       "position": "WILD"
@@ -120,28 +120,28 @@
     {
       "house": "High House Iron",
       "title": "The Merchant",
-      "reversed": false,
-      "confidence": 0.303,
+      "reversed": true,
+      "confidence": 0.321,
       "scores": {
-        "High House War": 0.042,
-        "High House Coin": 0.275,
-        "High House Shadow": 0.285,
-        "High House Life": 0.14,
-        "High House Iron": 0.303,
-        "High House Words": 0.132,
-        "High House Chains": 0.209
+        "High House War": 0.018,
+        "High House Coin": 0.002,
+        "High House Shadow": 0.239,
+        "High House Life": 0.13,
+        "High House Iron": 0.321,
+        "High House Words": 0.202,
+        "High House Chains": -0.08
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.533,
         "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.907
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.968
       },
       "article": {
-        "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
-        "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-        "source": "nyt",
+        "title": "AI Chatbots Started A Religion? Inside 'Spiralism', The Strange New Faith",
+        "url": "https://www.ndtv.com/artificial-intelligence/ai-chatbots-started-a-strange-digital-religion-thousands-of-users-became-followers-what-is-spiralism-12464964",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "WILD"
@@ -179,26 +179,26 @@
       "house": "High House Chains",
       "title": "The Knight",
       "reversed": false,
-      "confidence": 0.279,
+      "confidence": 0.241,
       "scores": {
-        "High House War": 0.095,
-        "High House Coin": 0.186,
-        "High House Shadow": 0.005,
-        "High House Life": 0.202,
-        "High House Iron": 0.11,
-        "High House Words": 0.107,
-        "High House Chains": 0.279
+        "High House War": 0.019,
+        "High House Coin": 0.231,
+        "High House Shadow": 0.221,
+        "High House Life": 0.04,
+        "High House Iron": 0.07,
+        "High House Words": 0.193,
+        "High House Chains": 0.241
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.554
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.75
       },
       "article": {
-        "title": "Uncertainty looms as 30-year Ganga Water Treaty expires",
-        "url": "https://dailypioneer.com/india/uncertainty-looms-as-30-year-ganga-water-treaty-expires",
+        "title": "Israel's Oct 7 commission: What will it probe, and can Netanyahu be held accountable",
+        "url": "https://timesofindia.indiatimes.com/world/middle-east/israels-october-7-inquiry-what-will-it-investigate-and-can-netanyahu-be-held-accountable/articleshow/136744008.cms",
         "source": "worldnews",
         "full_text": null
       },
@@ -207,11 +207,6 @@
   ],
   "relationships": [],
   "house_trends": {
-    "High House Coin": {
-      "trend": "stable",
-      "trend_ratio": 0.909,
-      "source": "gdelt_volume"
-    },
     "High House War": {
       "trend": "falling",
       "trend_ratio": 0.0,
