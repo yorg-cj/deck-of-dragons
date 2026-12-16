@@ -1,6 +1,35 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "cards": [
+    {
+      "house": "High House Iron",
+      "title": "The Merchant",
+      "reversed": true,
+      "confidence": 0.54,
+      "scores": {
+        "High House War": 0.138,
+        "High House Coin": 0.229,
+        "High House Shadow": 0.227,
+        "High House Life": 0.186,
+        "High House Iron": 0.54,
+        "High House Words": 0.139,
+        "High House Chains": 0.214
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.545,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.991
+      },
+      "article": {
+        "title": "The U.S. Has the Chips but China Controls the Robots",
+        "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "CENTER"
+    },
     {
       "house": "High House Shadow",
       "title": "The Knight",
@@ -28,7 +57,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "CENTER"
+      "position": "ASCENDING"
     },
     {
       "house": "High House Words",
@@ -57,7 +86,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "ASCENDING"
+      "position": "FOUNDATION"
     },
     {
       "house": "High House Life",
@@ -86,131 +115,107 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "FOUNDATION"
-    },
-    {
-      "house": "High House Coin",
-      "title": "The King",
-      "reversed": true,
-      "confidence": 0.337,
-      "scores": {
-        "High House War": 0.132,
-        "High House Coin": 0.337,
-        "High House Shadow": 0.151,
-        "High House Life": 0.112,
-        "High House Iron": 0.073,
-        "High House Words": 0.169,
-        "High House Chains": 0.234
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.54,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.982
-      },
-      "article": {
-        "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
-        "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "WILD"
-    },
-    {
-      "house": "High House Iron",
-      "title": "The Merchant",
-      "reversed": true,
-      "confidence": 0.321,
-      "scores": {
-        "High House War": 0.018,
-        "High House Coin": 0.002,
-        "High House Shadow": 0.239,
-        "High House Life": 0.13,
-        "High House Iron": 0.321,
-        "High House Words": 0.202,
-        "High House Chains": -0.08
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.533,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.968
-      },
-      "article": {
-        "title": "AI Chatbots Started A Religion? Inside 'Spiralism', The Strange New Faith",
-        "url": "https://www.ndtv.com/artificial-intelligence/ai-chatbots-started-a-strange-digital-religion-thousands-of-users-became-followers-what-is-spiralism-12464964",
-        "source": "worldnews",
-        "full_text": null
-      },
       "position": "WILD"
     },
     {
       "house": "High House War",
       "title": "The Army",
-      "reversed": false,
-      "confidence": 0.298,
+      "reversed": true,
+      "confidence": 0.363,
       "scores": {
-        "High House War": 0.298,
-        "High House Coin": 0.242,
-        "High House Shadow": 0.288,
-        "High House Life": 0.171,
-        "High House Iron": 0.002,
-        "High House Words": 0.286,
-        "High House Chains": 0.217
+        "High House War": 0.363,
+        "High House Coin": 0.048,
+        "High House Shadow": 0.135,
+        "High House Life": 0.048,
+        "High House Iron": -0.005,
+        "High House Words": 0.159,
+        "High House Chains": 0.056
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.518,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.926
+        "sentiment_score": 0.941
       },
       "article": {
-        "title": "DealBook Groundbreakers Tell What Is On Their Minds",
-        "url": "https://www.nytimes.com/2026/11/24/business/dealbook/dealbook-summit-groundbreakers.html",
-        "source": "nyt",
+        "title": "2 Hamas commanders among 3 terrorists involved in October 7 attack eliminated in Gaza strikes : IDF",
+        "url": "http://www.israelherald.com/news/279502987/2-hamas-commanders-among-3-terrorists-involved-in-october-7-attack-eliminated-in-gaza-strikes-idf",
+        "source": "gdelt_doc",
         "full_text": null
       },
-      "position": "WANING"
+      "position": "WILD"
     },
     {
       "house": "High House Chains",
       "title": "The Knight",
-      "reversed": false,
-      "confidence": 0.241,
+      "reversed": true,
+      "confidence": 0.323,
       "scores": {
-        "High House War": 0.019,
-        "High House Coin": 0.231,
-        "High House Shadow": 0.221,
-        "High House Life": 0.04,
-        "High House Iron": 0.07,
-        "High House Words": 0.193,
-        "High House Chains": 0.241
+        "High House War": 0.268,
+        "High House Coin": 0.193,
+        "High House Shadow": 0.244,
+        "High House Life": 0.146,
+        "High House Iron": 0.127,
+        "High House Words": 0.233,
+        "High House Chains": 0.323
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.543,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.987
+      },
+      "article": {
+        "title": "U.N. Fails to Regulate Lethal Autonomous Weapons, but Plans to Try Again",
+        "url": "https://www.nytimes.com/2026/11/21/world/europe/un-lethal-autonomous-weapons.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "EMERGING"
+    },
+    {
+      "house": "High House Coin",
+      "title": "The King",
+      "reversed": false,
+      "confidence": 0.322,
+      "scores": {
+        "High House War": 0.121,
+        "High House Coin": 0.322,
+        "High House Shadow": 0.156,
+        "High House Life": 0.032,
+        "High House Iron": 0.113,
+        "High House Words": 0.123,
+        "High House Chains": 0.266
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
         "sentiment": "POSITIVE",
-        "sentiment_score": 0.75
+        "sentiment_score": 0.881
       },
       "article": {
-        "title": "Israel's Oct 7 commission: What will it probe, and can Netanyahu be held accountable",
-        "url": "https://timesofindia.indiatimes.com/world/middle-east/israels-october-7-inquiry-what-will-it-investigate-and-can-netanyahu-be-held-accountable/articleshow/136744008.cms",
-        "source": "worldnews",
+        "title": "Morning Agenda: A Tale of Two Silicon Valleys",
+        "url": "https://news.blogs.nytimes.com/2016/05/18/morning-agenda-a-tale-of-two-silicon-valleys/",
+        "source": "nyt",
         "full_text": null
       },
-      "position": "EMERGING"
+      "position": "WANING"
     }
   ],
-  "relationships": [],
-  "house_trends": {
-    "High House War": {
-      "trend": "falling",
-      "trend_ratio": 0.0,
-      "source": "gdelt_volume"
+  "relationships": [
+    {
+      "house_a": "High House Words",
+      "house_b": "High House War",
+      "actor_a": "EGYPT",
+      "actor_b": "GAZA",
+      "relationship": "neutral",
+      "goldstein_avg": -1.376,
+      "confidence": 0.07,
+      "source": "gdelt_tone"
     }
-  }
+  ],
+  "house_trends": {}
 }
