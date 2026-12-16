@@ -60,30 +60,30 @@
       "position": "ASCENDING"
     },
     {
-      "house": "High House Words",
-      "title": "The Weaver",
-      "reversed": true,
-      "confidence": 0.428,
+      "house": "High House Coin",
+      "title": "The King",
+      "reversed": false,
+      "confidence": 0.396,
       "scores": {
-        "High House War": 0.108,
-        "High House Coin": 0.147,
-        "High House Shadow": 0.249,
-        "High House Life": 0.13,
-        "High House Iron": 0.012,
-        "High House Words": 0.428,
-        "High House Chains": 0.102
+        "High House War": -0.014,
+        "High House Coin": 0.396,
+        "High House Shadow": 0.127,
+        "High House Life": 0.067,
+        "High House Iron": 0.243,
+        "High House Words": 0.054,
+        "High House Chains": 0.162
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.542,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.986
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.995
       },
       "article": {
-        "title": "Egypt\u2019s Journalists on Trial",
-        "url": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
-        "source": "nyt",
+        "title": "Banks, beans and business: European economic round-up",
+        "url": "https://euroweeklynews.com/2026/12/16/banks-beans-and-business-european-economic-round-up",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "FOUNDATION"
@@ -118,30 +118,30 @@
       "position": "WILD"
     },
     {
-      "house": "High House War",
-      "title": "The Army",
+      "house": "High House Words",
+      "title": "The Weaver",
       "reversed": true,
-      "confidence": 0.363,
+      "confidence": 0.378,
       "scores": {
-        "High House War": 0.363,
-        "High House Coin": 0.048,
-        "High House Shadow": 0.135,
-        "High House Life": 0.048,
-        "High House Iron": -0.005,
-        "High House Words": 0.159,
-        "High House Chains": 0.056
+        "High House War": 0.292,
+        "High House Coin": 0.268,
+        "High House Shadow": 0.103,
+        "High House Life": 0.062,
+        "High House Iron": -0.029,
+        "High House Words": 0.378,
+        "High House Chains": 0.297
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.518,
+        "confidence": 0.543,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.941
+        "sentiment_score": 0.987
       },
       "article": {
-        "title": "2 Hamas commanders among 3 terrorists involved in October 7 attack eliminated in Gaza strikes : IDF",
-        "url": "http://www.israelherald.com/news/279502987/2-hamas-commanders-among-3-terrorists-involved-in-october-7-attack-eliminated-in-gaza-strikes-idf",
-        "source": "gdelt_doc",
+        "title": "Shock and Dread in the Gulf",
+        "url": "https://www.nytimes.com/2026/11/17/opinion/gulf-iran-israel-war.html",
+        "source": "nyt",
         "full_text": null
       },
       "position": "WILD"
@@ -176,46 +176,41 @@
       "position": "EMERGING"
     },
     {
-      "house": "High House Coin",
-      "title": "The King",
+      "house": "High House War",
+      "title": "The Army",
       "reversed": false,
-      "confidence": 0.322,
+      "confidence": 0.298,
       "scores": {
-        "High House War": 0.121,
-        "High House Coin": 0.322,
-        "High House Shadow": 0.156,
-        "High House Life": 0.032,
-        "High House Iron": 0.113,
-        "High House Words": 0.123,
-        "High House Chains": 0.266
+        "High House War": 0.298,
+        "High House Coin": 0.242,
+        "High House Shadow": 0.288,
+        "High House Life": 0.171,
+        "High House Iron": 0.002,
+        "High House Words": 0.286,
+        "High House Chains": 0.217
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.881
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.926
       },
       "article": {
-        "title": "Morning Agenda: A Tale of Two Silicon Valleys",
-        "url": "https://news.blogs.nytimes.com/2016/05/18/morning-agenda-a-tale-of-two-silicon-valleys/",
+        "title": "DealBook Groundbreakers Tell What Is On Their Minds",
+        "url": "https://www.nytimes.com/2026/11/24/business/dealbook/dealbook-summit-groundbreakers.html",
         "source": "nyt",
         "full_text": null
       },
       "position": "WANING"
     }
   ],
-  "relationships": [
-    {
-      "house_a": "High House Words",
-      "house_b": "High House War",
-      "actor_a": "EGYPT",
-      "actor_b": "GAZA",
-      "relationship": "neutral",
-      "goldstein_avg": -1.376,
-      "confidence": 0.07,
-      "source": "gdelt_tone"
+  "relationships": [],
+  "house_trends": {
+    "High House War": {
+      "trend": "stable",
+      "trend_ratio": 0.86,
+      "source": "gdelt_volume"
     }
-  ],
-  "house_trends": {}
+  }
 }
