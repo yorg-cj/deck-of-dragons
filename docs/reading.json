@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "cards": [
     {
       "house": "High House Iron",
@@ -60,35 +60,6 @@
       "position": "ASCENDING"
     },
     {
-      "house": "High House Coin",
-      "title": "The King",
-      "reversed": false,
-      "confidence": 0.396,
-      "scores": {
-        "High House War": -0.014,
-        "High House Coin": 0.396,
-        "High House Shadow": 0.127,
-        "High House Life": 0.067,
-        "High House Iron": 0.243,
-        "High House Words": 0.054,
-        "High House Chains": 0.162
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.995
-      },
-      "article": {
-        "title": "Banks, beans and business: European economic round-up",
-        "url": "https://euroweeklynews.com/2026/12/16/banks-beans-and-business-european-economic-round-up",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "FOUNDATION"
-    },
-    {
       "house": "High House Life",
       "title": "The King",
       "reversed": false,
@@ -115,7 +86,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "FOUNDATION"
     },
     {
       "house": "High House Words",
@@ -141,6 +112,35 @@
       "article": {
         "title": "Shock and Dread in the Gulf",
         "url": "https://www.nytimes.com/2026/11/17/opinion/gulf-iran-israel-war.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "WILD"
+    },
+    {
+      "house": "High House Coin",
+      "title": "The Throne",
+      "reversed": false,
+      "confidence": 0.34,
+      "scores": {
+        "High House War": 0.102,
+        "High House Coin": 0.34,
+        "High House Shadow": 0.179,
+        "High House Life": 0.013,
+        "High House Iron": 0.082,
+        "High House Words": 0.112,
+        "High House Chains": 0.229
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.989
+      },
+      "article": {
+        "title": "Iran Is Using Billions in Gold to Elude Trump\u2019s \u2018Stranglehold\u2019",
+        "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
         "source": "nyt",
         "full_text": null
       },
@@ -178,27 +178,27 @@
     {
       "house": "High House War",
       "title": "The Army",
-      "reversed": false,
-      "confidence": 0.298,
+      "reversed": true,
+      "confidence": 0.215,
       "scores": {
-        "High House War": 0.298,
-        "High House Coin": 0.242,
-        "High House Shadow": 0.288,
-        "High House Life": 0.171,
-        "High House Iron": 0.002,
-        "High House Words": 0.286,
-        "High House Chains": 0.217
+        "High House War": 0.215,
+        "High House Coin": 0.116,
+        "High House Shadow": 0.171,
+        "High House Life": 0.094,
+        "High House Iron": 0.003,
+        "High House Words": 0.181,
+        "High House Chains": 0.058
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.548,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.926
+        "sentiment_score": 0.996
       },
       "article": {
-        "title": "DealBook Groundbreakers Tell What Is On Their Minds",
-        "url": "https://www.nytimes.com/2026/11/24/business/dealbook/dealbook-summit-groundbreakers.html",
+        "title": "Fried chicken and a chat with an old friend: How Marcos catered to Trump",
+        "url": "https://www.nytimes.com/live/2026/11/18/world/trump-china-asia-apec/fried-chicken-and-a-chat-with-an-old-friend-how-marcos-catered-to-trump",
         "source": "nyt",
         "full_text": null
       },
@@ -206,11 +206,5 @@
     }
   ],
   "relationships": [],
-  "house_trends": {
-    "High House War": {
-      "trend": "stable",
-      "trend_ratio": 0.86,
-      "source": "gdelt_volume"
-    }
-  }
+  "house_trends": {}
 }
