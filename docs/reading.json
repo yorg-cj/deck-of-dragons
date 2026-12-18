@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "cards": [
     {
       "house": "High House Iron",
@@ -61,32 +61,61 @@
     },
     {
       "house": "High House Life",
-      "title": "The King",
-      "reversed": false,
-      "confidence": 0.383,
+      "title": "The Magi",
+      "reversed": true,
+      "confidence": 0.447,
       "scores": {
-        "High House War": 0.089,
-        "High House Coin": 0.142,
-        "High House Shadow": 0.022,
-        "High House Life": 0.383,
-        "High House Iron": 0.14,
-        "High House Words": 0.043,
-        "High House Chains": 0.203
+        "High House War": -0.003,
+        "High House Coin": 0.086,
+        "High House Shadow": 0.051,
+        "High House Life": 0.447,
+        "High House Iron": 0.014,
+        "High House Words": 0.219,
+        "High House Chains": 0.105
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.549,
         "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.97
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.999
       },
       "article": {
-        "title": "Here\u2019s Where People and Nature Are Thriving Together",
-        "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
+        "title": "If Scaring People on Climate Change Didn\u2019t Work, What Will?",
+        "url": "https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html",
         "source": "nyt",
         "full_text": null
       },
       "position": "FOUNDATION"
+    },
+    {
+      "house": "High House Coin",
+      "title": "The King",
+      "reversed": true,
+      "confidence": 0.415,
+      "scores": {
+        "High House War": 0.146,
+        "High House Coin": 0.415,
+        "High House Shadow": 0.139,
+        "High House Life": 0.008,
+        "High House Iron": 0.129,
+        "High House Words": 0.104,
+        "High House Chains": 0.148
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.548,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.996
+      },
+      "article": {
+        "title": "The Tug of War Between A.I. and Interest Rates",
+        "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "WANING"
     },
     {
       "house": "High House Words",
@@ -112,35 +141,6 @@
       "article": {
         "title": "Shock and Dread in the Gulf",
         "url": "https://www.nytimes.com/2026/11/17/opinion/gulf-iran-israel-war.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "WILD"
-    },
-    {
-      "house": "High House Coin",
-      "title": "The Throne",
-      "reversed": false,
-      "confidence": 0.34,
-      "scores": {
-        "High House War": 0.102,
-        "High House Coin": 0.34,
-        "High House Shadow": 0.179,
-        "High House Life": 0.013,
-        "High House Iron": 0.082,
-        "High House Words": 0.112,
-        "High House Chains": 0.229
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.989
-      },
-      "article": {
-        "title": "Iran Is Using Billions in Gold to Elude Trump\u2019s \u2018Stranglehold\u2019",
-        "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
         "source": "nyt",
         "full_text": null
       },
@@ -173,38 +173,49 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "EMERGING"
+      "position": "WILD"
     },
     {
       "house": "High House War",
       "title": "The Army",
       "reversed": true,
-      "confidence": 0.215,
+      "confidence": 0.219,
       "scores": {
-        "High House War": 0.215,
-        "High House Coin": 0.116,
-        "High House Shadow": 0.171,
-        "High House Life": 0.094,
-        "High House Iron": 0.003,
-        "High House Words": 0.181,
-        "High House Chains": 0.058
+        "High House War": 0.219,
+        "High House Coin": 0.047,
+        "High House Shadow": 0.068,
+        "High House Life": 0.03,
+        "High House Iron": 0.058,
+        "High House Words": 0.092,
+        "High House Chains": 0.173
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.548,
+        "confidence": 0.539,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.996
+        "sentiment_score": 0.981
       },
       "article": {
-        "title": "Fried chicken and a chat with an old friend: How Marcos catered to Trump",
-        "url": "https://www.nytimes.com/live/2026/11/18/world/trump-china-asia-apec/fried-chicken-and-a-chat-with-an-old-friend-how-marcos-catered-to-trump",
-        "source": "nyt",
+        "title": "Yemen's Houthis claim fresh territorial gains as fighting intensifies around Taiz",
+        "url": "https://bhaskarlive.in/international/yemens-houthis-claim-fresh-territorial-gains-as-fighting-intensifies-around-taiz-2180275",
+        "source": "worldnews",
         "full_text": null
       },
-      "position": "WANING"
+      "position": "EMERGING"
     }
   ],
   "relationships": [],
-  "house_trends": {}
+  "house_trends": {
+    "High House Coin": {
+      "trend": "falling",
+      "trend_ratio": 0.0,
+      "source": "gdelt_volume"
+    },
+    "High House War": {
+      "trend": "stable",
+      "trend_ratio": 1.003,
+      "source": "gdelt_volume"
+    }
+  }
 }
