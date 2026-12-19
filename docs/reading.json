@@ -1,35 +1,6 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "cards": [
-    {
-      "house": "High House Iron",
-      "title": "The Merchant",
-      "reversed": true,
-      "confidence": 0.54,
-      "scores": {
-        "High House War": 0.138,
-        "High House Coin": 0.229,
-        "High House Shadow": 0.227,
-        "High House Life": 0.186,
-        "High House Iron": 0.54,
-        "High House Words": 0.139,
-        "High House Chains": 0.214
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.545,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.991
-      },
-      "article": {
-        "title": "The U.S. Has the Chips but China Controls the Robots",
-        "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "CENTER"
-    },
     {
       "house": "High House Shadow",
       "title": "The Knight",
@@ -57,7 +28,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "ASCENDING"
+      "position": "CENTER"
     },
     {
       "house": "High House Life",
@@ -86,36 +57,65 @@
         "source": "nyt",
         "full_text": null
       },
+      "position": "ASCENDING"
+    },
+    {
+      "house": "High House Iron",
+      "title": "The Merchant",
+      "reversed": false,
+      "confidence": 0.441,
+      "scores": {
+        "High House War": 0.175,
+        "High House Coin": 0.108,
+        "High House Shadow": 0.093,
+        "High House Life": -0.0,
+        "High House Iron": 0.441,
+        "High House Words": -0.017,
+        "High House Chains": 0.058
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.992
+      },
+      "article": {
+        "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
+        "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+        "source": "nyt",
+        "full_text": null
+      },
       "position": "FOUNDATION"
     },
     {
       "house": "High House Coin",
       "title": "The King",
       "reversed": true,
-      "confidence": 0.415,
+      "confidence": 0.392,
       "scores": {
-        "High House War": 0.146,
-        "High House Coin": 0.415,
-        "High House Shadow": 0.139,
-        "High House Life": 0.008,
-        "High House Iron": 0.129,
-        "High House Words": 0.104,
-        "High House Chains": 0.148
+        "High House War": 0.142,
+        "High House Coin": 0.392,
+        "High House Shadow": 0.326,
+        "High House Life": 0.097,
+        "High House Iron": 0.175,
+        "High House Words": 0.198,
+        "High House Chains": 0.271
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.548,
+        "confidence": 0.53,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.996
+        "sentiment_score": 0.963
       },
       "article": {
-        "title": "The Tug of War Between A.I. and Interest Rates",
-        "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+        "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+        "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
         "source": "nyt",
         "full_text": null
       },
-      "position": "WANING"
+      "position": "WILD"
     },
     {
       "house": "High House Words",
@@ -147,71 +147,66 @@
       "position": "WILD"
     },
     {
-      "house": "High House Chains",
-      "title": "The Knight",
-      "reversed": true,
-      "confidence": 0.323,
-      "scores": {
-        "High House War": 0.268,
-        "High House Coin": 0.193,
-        "High House Shadow": 0.244,
-        "High House Life": 0.146,
-        "High House Iron": 0.127,
-        "High House Words": 0.233,
-        "High House Chains": 0.323
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.543,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.987
-      },
-      "article": {
-        "title": "U.N. Fails to Regulate Lethal Autonomous Weapons, but Plans to Try Again",
-        "url": "https://www.nytimes.com/2026/11/21/world/europe/un-lethal-autonomous-weapons.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "WILD"
-    },
-    {
       "house": "High House War",
       "title": "The Army",
       "reversed": true,
-      "confidence": 0.219,
+      "confidence": 0.327,
       "scores": {
-        "High House War": 0.219,
-        "High House Coin": 0.047,
-        "High House Shadow": 0.068,
-        "High House Life": 0.03,
-        "High House Iron": 0.058,
-        "High House Words": 0.092,
-        "High House Chains": 0.173
+        "High House War": 0.327,
+        "High House Coin": 0.243,
+        "High House Shadow": 0.2,
+        "High House Life": -0.004,
+        "High House Iron": 0.039,
+        "High House Words": 0.256,
+        "High House Chains": 0.225
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.539,
+        "confidence": 0.55,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.981
+        "sentiment_score": 0.999
       },
       "article": {
-        "title": "Yemen's Houthis claim fresh territorial gains as fighting intensifies around Taiz",
-        "url": "https://bhaskarlive.in/international/yemens-houthis-claim-fresh-territorial-gains-as-fighting-intensifies-around-taiz-2180275",
+        "title": "War on Iran has undermined US allies' security in West Asia",
+        "url": "https://en.mehrnews.com/news/250219/War-on-Iran-has-undermined-US-allies-security-in-West-Asia",
         "source": "worldnews",
         "full_text": null
       },
       "position": "EMERGING"
+    },
+    {
+      "house": "High House Chains",
+      "title": "The Knight",
+      "reversed": false,
+      "confidence": 0.267,
+      "scores": {
+        "High House War": 0.098,
+        "High House Coin": 0.136,
+        "High House Shadow": 0.135,
+        "High House Life": 0.221,
+        "High House Iron": 0.043,
+        "High House Words": 0.225,
+        "High House Chains": 0.267
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.9
+      },
+      "article": {
+        "title": "PACNEWS TWO, 18 DECEMBER 2026",
+        "url": "https://islandsbusiness.com/pacnews/pacnews-two-18-december-2026",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "WANING"
     }
   ],
   "relationships": [],
   "house_trends": {
-    "High House Coin": {
-      "trend": "falling",
-      "trend_ratio": 0.0,
-      "source": "gdelt_volume"
-    },
     "High House War": {
       "trend": "stable",
       "trend_ratio": 1.003,
