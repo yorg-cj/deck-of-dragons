@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "cards": [
     {
       "house": "High House Shadow",
       "title": "The Knight",
-      "reversed": false,
-      "confidence": 0.502,
+      "reversed": true,
+      "confidence": 0.471,
       "scores": {
-        "High House War": 0.119,
-        "High House Coin": 0.106,
-        "High House Shadow": 0.502,
-        "High House Life": 0.008,
-        "High House Iron": 0.156,
-        "High House Words": 0.231,
-        "High House Chains": 0.1
+        "High House War": 0.2,
+        "High House Coin": 0.264,
+        "High House Shadow": 0.471,
+        "High House Life": 0.059,
+        "High House Iron": 0.374,
+        "High House Words": 0.234,
+        "High House Chains": 0.251
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.531,
         "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.977
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.965
       },
       "article": {
-        "title": "American Spycraft Has Always Been a Rich Man\u2019s Game",
-        "url": "https://www.nytimes.com/2026/12/09/books/review/henry-r-schlesigner-the-age-of-amateurs.html",
+        "title": "China, Spies and A.I.",
+        "url": "https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html",
         "source": "nyt",
         "full_text": null
       },
@@ -115,7 +115,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "WANING"
     },
     {
       "house": "High House Words",
@@ -147,69 +147,90 @@
       "position": "WILD"
     },
     {
-      "house": "High House War",
-      "title": "The Army",
-      "reversed": true,
-      "confidence": 0.327,
-      "scores": {
-        "High House War": 0.327,
-        "High House Coin": 0.243,
-        "High House Shadow": 0.2,
-        "High House Life": -0.004,
-        "High House Iron": 0.039,
-        "High House Words": 0.256,
-        "High House Chains": 0.225
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.55,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.999
-      },
-      "article": {
-        "title": "War on Iran has undermined US allies' security in West Asia",
-        "url": "https://en.mehrnews.com/news/250219/War-on-Iran-has-undermined-US-allies-security-in-West-Asia",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "EMERGING"
-    },
-    {
       "house": "High House Chains",
       "title": "The Knight",
       "reversed": false,
-      "confidence": 0.267,
+      "confidence": 0.279,
       "scores": {
-        "High House War": 0.098,
-        "High House Coin": 0.136,
-        "High House Shadow": 0.135,
-        "High House Life": 0.221,
-        "High House Iron": 0.043,
-        "High House Words": 0.225,
-        "High House Chains": 0.267
+        "High House War": 0.096,
+        "High House Coin": 0.238,
+        "High House Shadow": 0.152,
+        "High House Life": 0.264,
+        "High House Iron": 0.013,
+        "High House Words": 0.231,
+        "High House Chains": 0.279
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.9
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.889
       },
       "article": {
-        "title": "PACNEWS TWO, 18 DECEMBER 2026",
-        "url": "https://islandsbusiness.com/pacnews/pacnews-two-18-december-2026",
+        "title": "G20 Miami Declaration Raises Concerns For India As Diplomats Flag Missing Climate Finance & Global South Commitments",
+        "url": "https://www.freepressjournal.in/world/g20-miami-declaration-raises-concerns-for-india-as-diplomats-flag-missing-climate-finance-global-south-commitments",
         "source": "worldnews",
         "full_text": null
       },
-      "position": "WANING"
+      "position": "WILD"
+    },
+    {
+      "house": "High House War",
+      "title": "The Army",
+      "reversed": true,
+      "confidence": 0.24,
+      "scores": {
+        "High House War": 0.24,
+        "High House Coin": 0.108,
+        "High House Shadow": 0.141,
+        "High House Life": -0.001,
+        "High House Iron": 0.09,
+        "High House Words": 0.092,
+        "High House Chains": 0.124
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.544,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.989
+      },
+      "article": {
+        "title": "Russian Defense Ministry Announces Strikes on Cargo Ship, 2 Locomotives Transporting Supplies for Ukrainian Forces",
+        "url": "https://qna.org.qa/en/news/news-details?id=russian-defense-ministry-announces-strikes-on-cargo-ship-2-locomotives-transporting-supplies-for-ukrainian-forces&date=20/12/2026",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "EMERGING"
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "house_a": "High House Shadow",
+      "house_b": "High House Chains",
+      "actor_a": "CHINA",
+      "actor_b": "INDIA",
+      "relationship": "neutral",
+      "goldstein_avg": 0.332,
+      "confidence": 0.07,
+      "source": "gdelt_tone"
+    },
+    {
+      "house_a": "High House Shadow",
+      "house_b": "High House War",
+      "actor_a": "CHINA",
+      "actor_b": "RUSSIAN DEFENSE MINISTRY",
+      "relationship": "neutral",
+      "goldstein_avg": -0.91,
+      "confidence": 0.07,
+      "source": "gdelt_tone"
+    }
+  ],
   "house_trends": {
-    "High House War": {
-      "trend": "stable",
-      "trend_ratio": 1.003,
+    "High House Coin": {
+      "trend": "falling",
+      "trend_ratio": 0.0,
       "source": "gdelt_volume"
     }
   }
