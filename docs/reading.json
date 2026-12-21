@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "cards": [
     {
       "house": "High House Shadow",
@@ -57,7 +57,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "ASCENDING"
+      "position": "FOUNDATION"
     },
     {
       "house": "High House Iron",
@@ -86,7 +86,36 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "FOUNDATION"
+      "position": "WILD"
+    },
+    {
+      "house": "High House Words",
+      "title": "The Weaver",
+      "reversed": false,
+      "confidence": 0.411,
+      "scores": {
+        "High House War": 0.159,
+        "High House Coin": 0.259,
+        "High House Shadow": 0.34,
+        "High House Life": 0.145,
+        "High House Iron": 0.173,
+        "High House Words": 0.411,
+        "High House Chains": 0.201
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.998
+      },
+      "article": {
+        "title": "David Ellison\u2019s Scorched-Earth Campaign to Forge a Media Empire",
+        "url": "https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "WILD"
     },
     {
       "house": "High House Coin",
@@ -118,18 +147,18 @@
       "position": "WANING"
     },
     {
-      "house": "High House Words",
-      "title": "The Weaver",
+      "house": "High House Chains",
+      "title": "The Knight",
       "reversed": true,
-      "confidence": 0.378,
+      "confidence": 0.323,
       "scores": {
-        "High House War": 0.292,
-        "High House Coin": 0.268,
-        "High House Shadow": 0.103,
-        "High House Life": 0.062,
-        "High House Iron": -0.029,
-        "High House Words": 0.378,
-        "High House Chains": 0.297
+        "High House War": 0.268,
+        "High House Coin": 0.193,
+        "High House Shadow": 0.244,
+        "High House Life": 0.146,
+        "High House Iron": 0.127,
+        "High House Words": 0.233,
+        "High House Chains": 0.323
       },
       "reversal": {
         "reversed": true,
@@ -139,90 +168,51 @@
         "sentiment_score": 0.987
       },
       "article": {
-        "title": "Shock and Dread in the Gulf",
-        "url": "https://www.nytimes.com/2026/11/17/opinion/gulf-iran-israel-war.html",
+        "title": "U.N. Fails to Regulate Lethal Autonomous Weapons, but Plans to Try Again",
+        "url": "https://www.nytimes.com/2026/11/21/world/europe/un-lethal-autonomous-weapons.html",
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "EMERGING"
     },
     {
-      "house": "High House Chains",
-      "title": "The Knight",
+      "house": "High House War",
+      "title": "The Army",
       "reversed": false,
-      "confidence": 0.279,
+      "confidence": 0.3,
       "scores": {
-        "High House War": 0.096,
-        "High House Coin": 0.238,
-        "High House Shadow": 0.152,
-        "High House Life": 0.264,
-        "High House Iron": 0.013,
-        "High House Words": 0.231,
-        "High House Chains": 0.279
+        "High House War": 0.3,
+        "High House Coin": 0.288,
+        "High House Shadow": 0.14,
+        "High House Life": 0.006,
+        "High House Iron": 0.059,
+        "High House Words": 0.154,
+        "High House Chains": 0.254
       },
       "reversal": {
         "reversed": false,
         "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.889
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.994
       },
       "article": {
-        "title": "G20 Miami Declaration Raises Concerns For India As Diplomats Flag Missing Climate Finance & Global South Commitments",
-        "url": "https://www.freepressjournal.in/world/g20-miami-declaration-raises-concerns-for-india-as-diplomats-flag-missing-climate-finance-global-south-commitments",
-        "source": "worldnews",
+        "title": "Iran\u2019s Military Has Seized the Country\u2019s Oil Wealth to Fund a War Machine",
+        "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+        "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
-    },
-    {
-      "house": "High House War",
-      "title": "The Army",
-      "reversed": true,
-      "confidence": 0.24,
-      "scores": {
-        "High House War": 0.24,
-        "High House Coin": 0.108,
-        "High House Shadow": 0.141,
-        "High House Life": -0.001,
-        "High House Iron": 0.09,
-        "High House Words": 0.092,
-        "High House Chains": 0.124
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.544,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.989
-      },
-      "article": {
-        "title": "Russian Defense Ministry Announces Strikes on Cargo Ship, 2 Locomotives Transporting Supplies for Ukrainian Forces",
-        "url": "https://qna.org.qa/en/news/news-details?id=russian-defense-ministry-announces-strikes-on-cargo-ship-2-locomotives-transporting-supplies-for-ukrainian-forces&date=20/12/2026",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "EMERGING"
+      "position": "ASCENDING"
     }
   ],
   "relationships": [
     {
       "house_a": "High House Shadow",
-      "house_b": "High House Chains",
-      "actor_a": "CHINA",
-      "actor_b": "INDIA",
-      "relationship": "neutral",
-      "goldstein_avg": 0.332,
-      "confidence": 0.07,
-      "source": "gdelt_tone"
-    },
-    {
-      "house_a": "High House Shadow",
       "house_b": "High House War",
       "actor_a": "CHINA",
-      "actor_b": "RUSSIAN DEFENSE MINISTRY",
-      "relationship": "neutral",
-      "goldstein_avg": -0.91,
+      "actor_b": "IRAN",
+      "relationship": "opposed",
+      "goldstein_avg": -1.703,
       "confidence": 0.07,
       "source": "gdelt_tone"
     }
