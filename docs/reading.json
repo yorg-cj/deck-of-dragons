@@ -1,6 +1,35 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "cards": [
+    {
+      "house": "High House Life",
+      "title": "The King",
+      "reversed": false,
+      "confidence": 0.491,
+      "scores": {
+        "High House War": 0.051,
+        "High House Coin": 0.13,
+        "High House Shadow": 0.111,
+        "High House Life": 0.491,
+        "High House Iron": -0.005,
+        "High House Words": 0.229,
+        "High House Chains": 0.194
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.807
+      },
+      "article": {
+        "title": "The Guardian view on the climate crisis: vulnerable communities need our help | Editorial",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "CENTER"
+    },
     {
       "house": "High House Shadow",
       "title": "The Knight",
@@ -28,36 +57,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "CENTER"
-    },
-    {
-      "house": "High House Life",
-      "title": "The Magi",
-      "reversed": true,
-      "confidence": 0.447,
-      "scores": {
-        "High House War": -0.003,
-        "High House Coin": 0.086,
-        "High House Shadow": 0.051,
-        "High House Life": 0.447,
-        "High House Iron": 0.014,
-        "High House Words": 0.219,
-        "High House Chains": 0.105
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.549,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.999
-      },
-      "article": {
-        "title": "If Scaring People on Climate Change Didn\u2019t Work, What Will?",
-        "url": "https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "FOUNDATION"
+      "position": "ASCENDING"
     },
     {
       "house": "High House Iron",
@@ -86,7 +86,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "FOUNDATION"
     },
     {
       "house": "High House Words",
@@ -144,7 +144,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WANING"
+      "position": "WILD"
     },
     {
       "house": "High House Chains",
@@ -202,25 +202,25 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "ASCENDING"
+      "position": "WANING"
     }
   ],
   "relationships": [
     {
-      "house_a": "High House Shadow",
-      "house_b": "High House War",
-      "actor_a": "CHINA",
-      "actor_b": "IRAN",
-      "relationship": "opposed",
-      "goldstein_avg": -1.703,
-      "confidence": 0.07,
+      "house_a": "High House Life",
+      "house_b": "High House Shadow",
+      "actor_a": "GUARDIAN",
+      "actor_b": "CHINA",
+      "relationship": "neutral",
+      "goldstein_avg": 0.687,
+      "confidence": 0.09,
       "source": "gdelt_tone"
     }
   ],
   "house_trends": {
-    "High House Coin": {
+    "High House War": {
       "trend": "falling",
-      "trend_ratio": 0.0,
+      "trend_ratio": 0.506,
       "source": "gdelt_volume"
     }
   }
