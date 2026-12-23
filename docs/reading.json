@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "cards": [
     {
       "house": "High House Life",
@@ -31,64 +31,6 @@
       "position": "CENTER"
     },
     {
-      "house": "High House Shadow",
-      "title": "The Knight",
-      "reversed": true,
-      "confidence": 0.471,
-      "scores": {
-        "High House War": 0.2,
-        "High House Coin": 0.264,
-        "High House Shadow": 0.471,
-        "High House Life": 0.059,
-        "High House Iron": 0.374,
-        "High House Words": 0.234,
-        "High House Chains": 0.251
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.531,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.965
-      },
-      "article": {
-        "title": "China, Spies and A.I.",
-        "url": "https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "ASCENDING"
-    },
-    {
-      "house": "High House Iron",
-      "title": "The Merchant",
-      "reversed": false,
-      "confidence": 0.441,
-      "scores": {
-        "High House War": 0.175,
-        "High House Coin": 0.108,
-        "High House Shadow": 0.093,
-        "High House Life": -0.0,
-        "High House Iron": 0.441,
-        "High House Words": -0.017,
-        "High House Chains": 0.058
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.992
-      },
-      "article": {
-        "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
-        "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "FOUNDATION"
-    },
-    {
       "house": "High House Words",
       "title": "The Weaver",
       "reversed": false,
@@ -115,7 +57,36 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "ASCENDING"
+    },
+    {
+      "house": "High House Iron",
+      "title": "The Merchant",
+      "reversed": false,
+      "confidence": 0.395,
+      "scores": {
+        "High House War": 0.127,
+        "High House Coin": 0.208,
+        "High House Shadow": 0.174,
+        "High House Life": 0.035,
+        "High House Iron": 0.395,
+        "High House Words": -0.044,
+        "High House Chains": 0.007
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.985
+      },
+      "article": {
+        "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 1.",
+        "url": "https://www.fool.com/investing/2026/12/23/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-1",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "FOUNDATION"
     },
     {
       "house": "High House Coin",
@@ -173,7 +144,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "EMERGING"
+      "position": "WILD"
     },
     {
       "house": "High House War",
@@ -203,24 +174,53 @@
         "full_text": null
       },
       "position": "WANING"
+    },
+    {
+      "house": "High House Shadow",
+      "title": "The Knight",
+      "reversed": true,
+      "confidence": 0.299,
+      "scores": {
+        "High House War": 0.114,
+        "High House Coin": 0.169,
+        "High House Shadow": 0.299,
+        "High House Life": 0.036,
+        "High House Iron": 0.02,
+        "High House Words": 0.207,
+        "High House Chains": 0.097
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.517,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.94
+      },
+      "article": {
+        "title": "Canada\u2019s Spy Chief Sees Signs of Iran in Toronto Shootings",
+        "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "EMERGING"
     }
   ],
   "relationships": [
     {
-      "house_a": "High House Life",
+      "house_a": "High House War",
       "house_b": "High House Shadow",
-      "actor_a": "GUARDIAN",
-      "actor_b": "CHINA",
-      "relationship": "neutral",
-      "goldstein_avg": 0.687,
-      "confidence": 0.09,
+      "actor_a": "IRAN",
+      "actor_b": "CANADA",
+      "relationship": "opposed",
+      "goldstein_avg": -1.6,
+      "confidence": 0.08,
       "source": "gdelt_tone"
     }
   ],
   "house_trends": {
     "High House War": {
       "trend": "falling",
-      "trend_ratio": 0.506,
+      "trend_ratio": 0.229,
       "source": "gdelt_volume"
     }
   }
