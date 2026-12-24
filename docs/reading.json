@@ -1,92 +1,63 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "cards": [
     {
-      "house": "High House Life",
-      "title": "The King",
-      "reversed": false,
-      "confidence": 0.491,
+      "house": "High House Iron",
+      "title": "The Merchant",
+      "reversed": true,
+      "confidence": 0.455,
       "scores": {
-        "High House War": 0.051,
-        "High House Coin": 0.13,
-        "High House Shadow": 0.111,
-        "High House Life": 0.491,
-        "High House Iron": -0.005,
-        "High House Words": 0.229,
-        "High House Chains": 0.194
+        "High House War": 0.093,
+        "High House Coin": 0.167,
+        "High House Shadow": 0.237,
+        "High House Life": 0.063,
+        "High House Iron": 0.455,
+        "High House Words": 0.198,
+        "High House Chains": 0.2
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.549,
         "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.807
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.998
       },
       "article": {
-        "title": "The Guardian view on the climate crisis: vulnerable communities need our help | Editorial",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help",
+        "title": "US offshoring restrictions could undermine technology innovation, AI leadership: Industry body",
+        "url": "https://bhaskarlive.in/business/us-offshoring-restrictions-could-undermine-technology-innovation-ai-leadership-industry-body-2182987",
         "source": "worldnews",
         "full_text": null
       },
       "position": "CENTER"
     },
     {
-      "house": "High House Words",
-      "title": "The Weaver",
-      "reversed": false,
-      "confidence": 0.411,
+      "house": "High House Life",
+      "title": "The Magi",
+      "reversed": true,
+      "confidence": 0.447,
       "scores": {
-        "High House War": 0.159,
-        "High House Coin": 0.259,
-        "High House Shadow": 0.34,
-        "High House Life": 0.145,
-        "High House Iron": 0.173,
-        "High House Words": 0.411,
-        "High House Chains": 0.201
+        "High House War": -0.003,
+        "High House Coin": 0.086,
+        "High House Shadow": 0.051,
+        "High House Life": 0.447,
+        "High House Iron": 0.014,
+        "High House Words": 0.219,
+        "High House Chains": 0.105
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.549,
         "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.998
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.999
       },
       "article": {
-        "title": "David Ellison\u2019s Scorched-Earth Campaign to Forge a Media Empire",
-        "url": "https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html",
+        "title": "If Scaring People on Climate Change Didn\u2019t Work, What Will?",
+        "url": "https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html",
         "source": "nyt",
         "full_text": null
       },
       "position": "ASCENDING"
-    },
-    {
-      "house": "High House Iron",
-      "title": "The Merchant",
-      "reversed": false,
-      "confidence": 0.395,
-      "scores": {
-        "High House War": 0.127,
-        "High House Coin": 0.208,
-        "High House Shadow": 0.174,
-        "High House Life": 0.035,
-        "High House Iron": 0.395,
-        "High House Words": -0.044,
-        "High House Chains": 0.007
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.985
-      },
-      "article": {
-        "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 1.",
-        "url": "https://www.fool.com/investing/2026/12/23/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-1",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "FOUNDATION"
     },
     {
       "house": "High House Coin",
@@ -112,6 +83,66 @@
       "article": {
         "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
         "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "WILD"
+    },
+    {
+      "house": "High House Words",
+      "title": "The Weaver",
+      "reversed": true,
+      "confidence": 0.378,
+      "scores": {
+        "High House War": 0.292,
+        "High House Coin": 0.268,
+        "High House Shadow": 0.103,
+        "High House Life": 0.062,
+        "High House Iron": -0.029,
+        "High House Words": 0.378,
+        "High House Chains": 0.297
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.543,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.987
+      },
+      "article": {
+        "title": "Shock and Dread in the Gulf",
+        "url": "https://www.nytimes.com/2026/11/17/opinion/gulf-iran-israel-war.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "FOUNDATION"
+    },
+    {
+      "house": "High House Shadow",
+      "title": "The Knight",
+      "reversed": true,
+      "confidence": 0.374,
+      "scores": {
+        "High House War": 0.126,
+        "High House Coin": 0.157,
+        "High House Shadow": 0.374,
+        "High House Life": 0.062,
+        "High House Iron": 0.242,
+        "High House Words": 0.194,
+        "High House Chains": 0.161
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.6,
+        "matched_signals": [
+          "revealed"
+        ],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.999
+      },
+      "article": {
+        "title": "The Billionaire, the Suspected Spy and the Battle for A.I.",
+        "url": "https://www.nytimes.com/interactive/2026/12/23/technology/jensen-huang-nvidia-ai-chips-china.html",
         "source": "nyt",
         "full_text": null
       },
@@ -144,83 +175,54 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WILD"
+      "position": "EMERGING"
     },
     {
       "house": "High House War",
       "title": "The Army",
-      "reversed": false,
-      "confidence": 0.3,
-      "scores": {
-        "High House War": 0.3,
-        "High House Coin": 0.288,
-        "High House Shadow": 0.14,
-        "High House Life": 0.006,
-        "High House Iron": 0.059,
-        "High House Words": 0.154,
-        "High House Chains": 0.254
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.994
-      },
-      "article": {
-        "title": "Iran\u2019s Military Has Seized the Country\u2019s Oil Wealth to Fund a War Machine",
-        "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "WANING"
-    },
-    {
-      "house": "High House Shadow",
-      "title": "The Knight",
       "reversed": true,
-      "confidence": 0.299,
+      "confidence": 0.284,
       "scores": {
-        "High House War": 0.114,
-        "High House Coin": 0.169,
-        "High House Shadow": 0.299,
-        "High House Life": 0.036,
-        "High House Iron": 0.02,
-        "High House Words": 0.207,
-        "High House Chains": 0.097
+        "High House War": 0.284,
+        "High House Coin": 0.232,
+        "High House Shadow": 0.162,
+        "High House Life": -0.085,
+        "High House Iron": -0.002,
+        "High House Words": 0.273,
+        "High House Chains": 0.174
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.517,
+        "confidence": 0.545,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.94
+        "sentiment_score": 0.992
       },
       "article": {
-        "title": "Canada\u2019s Spy Chief Sees Signs of Iran in Toronto Shootings",
-        "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
-        "source": "nyt",
+        "title": "From \u2018shareholder\u2019 to mere neighbour? Why Iran is lashing out at Iraq",
+        "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+        "source": "worldnews",
         "full_text": null
       },
-      "position": "EMERGING"
+      "position": "WANING"
     }
   ],
   "relationships": [
     {
-      "house_a": "High House War",
-      "house_b": "High House Shadow",
-      "actor_a": "IRAN",
-      "actor_b": "CANADA",
-      "relationship": "opposed",
-      "goldstein_avg": -1.6,
+      "house_a": "High House Shadow",
+      "house_b": "High House War",
+      "actor_a": "THE SUSPECTED SPY",
+      "actor_b": "IRAN",
+      "relationship": "neutral",
+      "goldstein_avg": -0.706,
       "confidence": 0.08,
       "source": "gdelt_tone"
     }
   ],
   "house_trends": {
-    "High House War": {
-      "trend": "falling",
-      "trend_ratio": 0.229,
+    "High House Coin": {
+      "trend": "stable",
+      "trend_ratio": 1.054,
       "source": "gdelt_volume"
     }
   }
