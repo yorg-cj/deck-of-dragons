@@ -1,30 +1,32 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "cards": [
     {
-      "house": "High House Iron",
-      "title": "The Merchant",
+      "house": "High House Coin",
+      "title": "The King",
       "reversed": true,
-      "confidence": 0.455,
+      "confidence": 0.449,
       "scores": {
-        "High House War": 0.093,
-        "High House Coin": 0.167,
-        "High House Shadow": 0.237,
-        "High House Life": 0.063,
-        "High House Iron": 0.455,
-        "High House Words": 0.198,
-        "High House Chains": 0.2
+        "High House War": 0.05,
+        "High House Coin": 0.449,
+        "High House Shadow": 0.267,
+        "High House Life": 0.009,
+        "High House Iron": -0.039,
+        "High House Words": 0.233,
+        "High House Chains": 0.381
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.549,
-        "matched_signals": [],
+        "confidence": 0.7,
+        "matched_signals": [
+          "sanction"
+        ],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.998
+        "sentiment_score": 0.921
       },
       "article": {
-        "title": "US offshoring restrictions could undermine technology innovation, AI leadership: Industry body",
-        "url": "https://bhaskarlive.in/business/us-offshoring-restrictions-could-undermine-technology-innovation-ai-leadership-industry-body-2182987",
+        "title": "The Innocent People Who Pay for Other People\u2019s Crimes",
+        "url": "https://www.bahamasb2b.com/business/sanctions-innocent-workers-bahamian-business",
         "source": "worldnews",
         "full_text": null
       },
@@ -60,30 +62,59 @@
       "position": "ASCENDING"
     },
     {
-      "house": "High House Coin",
-      "title": "The King",
+      "house": "High House Shadow",
+      "title": "The Knight",
       "reversed": true,
-      "confidence": 0.392,
+      "confidence": 0.426,
       "scores": {
-        "High House War": 0.142,
-        "High House Coin": 0.392,
-        "High House Shadow": 0.326,
-        "High House Life": 0.097,
-        "High House Iron": 0.175,
-        "High House Words": 0.198,
-        "High House Chains": 0.271
+        "High House War": 0.146,
+        "High House Coin": 0.215,
+        "High House Shadow": 0.426,
+        "High House Life": 0.073,
+        "High House Iron": 0.229,
+        "High House Words": 0.188,
+        "High House Chains": 0.205
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.53,
+        "confidence": 0.543,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.963
+        "sentiment_score": 0.986
       },
       "article": {
-        "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
-        "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+        "title": "Spies, Front Companies and Smugglers: China\u2019s Hunt for Taiwan\u2019s Chips",
+        "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
         "source": "nyt",
+        "full_text": null
+      },
+      "position": "FOUNDATION"
+    },
+    {
+      "house": "High House Iron",
+      "title": "The Merchant",
+      "reversed": true,
+      "confidence": 0.4,
+      "scores": {
+        "High House War": 0.025,
+        "High House Coin": 0.166,
+        "High House Shadow": 0.25,
+        "High House Life": 0.15,
+        "High House Iron": 0.4,
+        "High House Words": 0.116,
+        "High House Chains": 0.143
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.545,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.991
+      },
+      "article": {
+        "title": "AI regulation paper: Industry, analysts have mixed reactions",
+        "url": "https://www.thehindubusinessline.com/info-tech/ai-regulation-paper-industry-analysts-have-mixed-reactions/article71856581.ece",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "WILD"
@@ -115,64 +146,33 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "FOUNDATION"
-    },
-    {
-      "house": "High House Shadow",
-      "title": "The Knight",
-      "reversed": true,
-      "confidence": 0.374,
-      "scores": {
-        "High House War": 0.126,
-        "High House Coin": 0.157,
-        "High House Shadow": 0.374,
-        "High House Life": 0.062,
-        "High House Iron": 0.242,
-        "High House Words": 0.194,
-        "High House Chains": 0.161
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.6,
-        "matched_signals": [
-          "revealed"
-        ],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.999
-      },
-      "article": {
-        "title": "The Billionaire, the Suspected Spy and the Battle for A.I.",
-        "url": "https://www.nytimes.com/interactive/2026/12/23/technology/jensen-huang-nvidia-ai-chips-china.html",
-        "source": "nyt",
-        "full_text": null
-      },
       "position": "WILD"
     },
     {
       "house": "High House Chains",
       "title": "The Knight",
       "reversed": true,
-      "confidence": 0.323,
+      "confidence": 0.354,
       "scores": {
-        "High House War": 0.268,
-        "High House Coin": 0.193,
-        "High House Shadow": 0.244,
-        "High House Life": 0.146,
-        "High House Iron": 0.127,
-        "High House Words": 0.233,
-        "High House Chains": 0.323
+        "High House War": 0.18,
+        "High House Coin": 0.29,
+        "High House Shadow": 0.105,
+        "High House Life": 0.123,
+        "High House Iron": 0.152,
+        "High House Words": 0.145,
+        "High House Chains": 0.354
       },
       "reversal": {
         "reversed": true,
         "confidence": 0.543,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.987
+        "sentiment_score": 0.986
       },
       "article": {
-        "title": "U.N. Fails to Regulate Lethal Autonomous Weapons, but Plans to Try Again",
-        "url": "https://www.nytimes.com/2026/11/21/world/europe/un-lethal-autonomous-weapons.html",
-        "source": "nyt",
+        "title": "Turkiye\u2019s foreign policy balancing act leading into 2027",
+        "url": "https://www.arabnews.com/opinion/turkiyes-foreign-policy-balancing-act-leading-into-2027-3017601",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "EMERGING"
@@ -180,50 +180,33 @@
     {
       "house": "High House War",
       "title": "The Army",
-      "reversed": true,
-      "confidence": 0.284,
+      "reversed": false,
+      "confidence": 0.245,
       "scores": {
-        "High House War": 0.284,
-        "High House Coin": 0.232,
-        "High House Shadow": 0.162,
-        "High House Life": -0.085,
-        "High House Iron": -0.002,
-        "High House Words": 0.273,
-        "High House Chains": 0.174
+        "High House War": 0.245,
+        "High House Coin": 0.222,
+        "High House Shadow": 0.183,
+        "High House Life": 0.055,
+        "High House Iron": 0.14,
+        "High House Words": 0.199,
+        "High House Chains": 0.182
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.545,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.992
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.883
       },
       "article": {
-        "title": "From \u2018shareholder\u2019 to mere neighbour? Why Iran is lashing out at Iraq",
-        "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+        "title": "Can China-Russia ties survive a shifting balance of power?",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379356/can-china-russia-ties-survive-shifting-balance-power",
         "source": "worldnews",
         "full_text": null
       },
       "position": "WANING"
     }
   ],
-  "relationships": [
-    {
-      "house_a": "High House Shadow",
-      "house_b": "High House War",
-      "actor_a": "THE SUSPECTED SPY",
-      "actor_b": "IRAN",
-      "relationship": "neutral",
-      "goldstein_avg": -0.706,
-      "confidence": 0.08,
-      "source": "gdelt_tone"
-    }
-  ],
-  "house_trends": {
-    "High House Coin": {
-      "trend": "stable",
-      "trend_ratio": 1.054,
-      "source": "gdelt_volume"
-    }
-  }
+  "relationships": [],
+  "house_trends": {}
 }
