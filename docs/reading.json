@@ -1,35 +1,6 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "cards": [
-    {
-      "house": "High House Coin",
-      "title": "The King",
-      "reversed": false,
-      "confidence": 0.495,
-      "scores": {
-        "High House War": 0.123,
-        "High House Coin": 0.495,
-        "High House Shadow": 0.246,
-        "High House Life": 0.091,
-        "High House Iron": 0.365,
-        "High House Words": 0.138,
-        "High House Chains": 0.282
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.999
-      },
-      "article": {
-        "title": "Tariffs, AI, and War: A Tumultuous Economic Year Ends With Optimism",
-        "url": "https://www.theepochtimes.com/article/tariffs-ai-and-war-a-tumultuous-economic-year-ends-with-optimism-6137392",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "CENTER"
-    },
     {
       "house": "High House Life",
       "title": "The Magi",
@@ -57,7 +28,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "ASCENDING"
+      "position": "CENTER"
     },
     {
       "house": "High House Shadow",
@@ -86,94 +57,123 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "FOUNDATION"
+      "position": "ASCENDING"
     },
     {
-      "house": "High House Iron",
-      "title": "The Merchant",
+      "house": "High House War",
+      "title": "The Army",
       "reversed": true,
-      "confidence": 0.385,
+      "confidence": 0.421,
       "scores": {
-        "High House War": 0.121,
-        "High House Coin": 0.32,
-        "High House Shadow": 0.184,
-        "High House Life": 0.044,
-        "High House Iron": 0.385,
-        "High House Words": 0.01,
-        "High House Chains": 0.06
+        "High House War": 0.421,
+        "High House Coin": 0.221,
+        "High House Shadow": 0.37,
+        "High House Life": 0.085,
+        "High House Iron": 0.047,
+        "High House Words": 0.342,
+        "High House Chains": 0.268
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.546,
+        "confidence": 0.55,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.993
+        "sentiment_score": 1.0
       },
       "article": {
-        "title": "Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.",
-        "url": "https://www.fool.com/investing/2026/12/26/got-1000-2-magnificent-ai-stocks-to-buy-before-2027",
+        "title": "Trump\u2019s Latest Illegal and Undisciplined Military Attack",
+        "url": "https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "FOUNDATION"
+    },
+    {
+      "house": "High House Words",
+      "title": "The Weaver",
+      "reversed": false,
+      "confidence": 0.407,
+      "scores": {
+        "High House War": 0.295,
+        "High House Coin": 0.31,
+        "High House Shadow": 0.212,
+        "High House Life": 0.128,
+        "High House Iron": 0.107,
+        "High House Words": 0.407,
+        "High House Chains": 0.365
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.914
+      },
+      "article": {
+        "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+        "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
         "source": "worldnews",
         "full_text": null
       },
       "position": "WILD"
     },
     {
-      "house": "High House Words",
-      "title": "The Weaver",
-      "reversed": true,
-      "confidence": 0.378,
+      "house": "High House Coin",
+      "title": "The King",
+      "reversed": false,
+      "confidence": 0.397,
       "scores": {
-        "High House War": 0.292,
-        "High House Coin": 0.268,
-        "High House Shadow": 0.103,
-        "High House Life": 0.062,
-        "High House Iron": -0.029,
-        "High House Words": 0.378,
-        "High House Chains": 0.297
+        "High House War": 0.104,
+        "High House Coin": 0.397,
+        "High House Shadow": 0.059,
+        "High House Life": 0.085,
+        "High House Iron": 0.178,
+        "High House Words": -0.094,
+        "High House Chains": 0.109
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.543,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.987
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.992
       },
       "article": {
-        "title": "Shock and Dread in the Gulf",
-        "url": "https://www.nytimes.com/2026/11/17/opinion/gulf-iran-israel-war.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "WILD"
-    },
-    {
-      "house": "High House War",
-      "title": "The Army",
-      "reversed": true,
-      "confidence": 0.336,
-      "scores": {
-        "High House War": 0.336,
-        "High House Coin": 0.196,
-        "High House Shadow": 0.264,
-        "High House Life": 0.083,
-        "High House Iron": 0.311,
-        "High House Words": 0.252,
-        "High House Chains": 0.239
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.537,
-        "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.976
-      },
-      "article": {
-        "title": "Iranian Drones and U.S. Politics Test the Gulf\u2019s A.I. Ambitions",
-        "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-        "source": "nyt",
+        "title": "If the U.S. Enters a Recession in 2027, This Is My Top ETF Recommendation",
+        "url": "https://www.fool.com/investing/2026/12/28/if-the-us-enters-a-recession-in-2027-this-is-my-top-etf-recommendation",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "EMERGING"
+    },
+    {
+      "house": "High House Iron",
+      "title": "The Merchant",
+      "reversed": false,
+      "confidence": 0.387,
+      "scores": {
+        "High House War": 0.054,
+        "High House Coin": 0.041,
+        "High House Shadow": 0.18,
+        "High House Life": 0.133,
+        "High House Iron": 0.387,
+        "High House Words": 0.053,
+        "High House Chains": -0.037
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.996
+      },
+      "article": {
+        "title": "Tripura partners with IIT Madras and Google to expand AI learning",
+        "url": "https://thenewsmill.com/2026/12/tripura-partners-with-iit-madras-and-google-to-expand-ai-learning",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "WILD"
     },
     {
       "house": "High House Chains",
@@ -205,6 +205,23 @@
       "position": "WANING"
     }
   ],
-  "relationships": [],
-  "house_trends": {}
+  "relationships": [
+    {
+      "house_a": "High House Shadow",
+      "house_b": "High House Iron",
+      "actor_a": "CHINA",
+      "actor_b": "IIT MADRAS",
+      "relationship": "neutral",
+      "goldstein_avg": -0.004,
+      "confidence": 0.31,
+      "source": "gdelt_tone"
+    }
+  ],
+  "house_trends": {
+    "High House Coin": {
+      "trend": "rising",
+      "trend_ratio": 1.975,
+      "source": "gdelt_volume"
+    }
+  }
 }
