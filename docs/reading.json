@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "cards": [
     {
       "house": "High House Life",
@@ -115,62 +115,33 @@
         "source": "worldnews",
         "full_text": null
       },
-      "position": "WILD"
-    },
-    {
-      "house": "High House Coin",
-      "title": "The King",
-      "reversed": false,
-      "confidence": 0.397,
-      "scores": {
-        "High House War": 0.104,
-        "High House Coin": 0.397,
-        "High House Shadow": 0.059,
-        "High House Life": 0.085,
-        "High House Iron": 0.178,
-        "High House Words": -0.094,
-        "High House Chains": 0.109
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.992
-      },
-      "article": {
-        "title": "If the U.S. Enters a Recession in 2027, This Is My Top ETF Recommendation",
-        "url": "https://www.fool.com/investing/2026/12/28/if-the-us-enters-a-recession-in-2027-this-is-my-top-etf-recommendation",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "EMERGING"
+      "position": "WANING"
     },
     {
       "house": "High House Iron",
       "title": "The Merchant",
-      "reversed": false,
-      "confidence": 0.387,
+      "reversed": true,
+      "confidence": 0.374,
       "scores": {
-        "High House War": 0.054,
-        "High House Coin": 0.041,
-        "High House Shadow": 0.18,
-        "High House Life": 0.133,
-        "High House Iron": 0.387,
-        "High House Words": 0.053,
-        "High House Chains": -0.037
+        "High House War": 0.098,
+        "High House Coin": 0.357,
+        "High House Shadow": 0.218,
+        "High House Life": 0.079,
+        "High House Iron": 0.374,
+        "High House Words": 0.184,
+        "High House Chains": 0.24
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.549,
         "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.996
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.998
       },
       "article": {
-        "title": "Tripura partners with IIT Madras and Google to expand AI learning",
-        "url": "https://thenewsmill.com/2026/12/tripura-partners-with-iit-madras-and-google-to-expand-ai-learning",
-        "source": "worldnews",
+        "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+        "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+        "source": "nyt",
         "full_text": null
       },
       "position": "WILD"
@@ -202,25 +173,43 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WANING"
-    }
-  ],
-  "relationships": [
+      "position": "WILD"
+    },
     {
-      "house_a": "High House Shadow",
-      "house_b": "High House Iron",
-      "actor_a": "CHINA",
-      "actor_b": "IIT MADRAS",
-      "relationship": "neutral",
-      "goldstein_avg": -0.004,
-      "confidence": 0.31,
-      "source": "gdelt_tone"
+      "house": "High House Coin",
+      "title": "The King",
+      "reversed": false,
+      "confidence": 0.322,
+      "scores": {
+        "High House War": 0.121,
+        "High House Coin": 0.322,
+        "High House Shadow": 0.156,
+        "High House Life": 0.032,
+        "High House Iron": 0.113,
+        "High House Words": 0.123,
+        "High House Chains": 0.266
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.881
+      },
+      "article": {
+        "title": "Morning Agenda: A Tale of Two Silicon Valleys",
+        "url": "https://news.blogs.nytimes.com/2016/05/18/morning-agenda-a-tale-of-two-silicon-valleys/",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "EMERGING"
     }
   ],
+  "relationships": [],
   "house_trends": {
-    "High House Coin": {
-      "trend": "rising",
-      "trend_ratio": 1.975,
+    "High House Words": {
+      "trend": "falling",
+      "trend_ratio": 0.0,
       "source": "gdelt_volume"
     }
   }
