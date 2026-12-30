@@ -1,6 +1,35 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "cards": [
+    {
+      "house": "High House Iron",
+      "title": "The Merchant",
+      "reversed": false,
+      "confidence": 0.466,
+      "scores": {
+        "High House War": 0.113,
+        "High House Coin": 0.212,
+        "High House Shadow": 0.22,
+        "High House Life": 0.104,
+        "High House Iron": 0.466,
+        "High House Words": 0.03,
+        "High House Chains": 0.045
+      },
+      "reversal": {
+        "reversed": false,
+        "confidence": 0.0,
+        "matched_signals": [],
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.998
+      },
+      "article": {
+        "title": "Down 50% From the Peak, This AI Infrastructure Stock Is Finally Getting Really Interesting",
+        "url": "https://www.fool.com/investing/2026/12/30/down-50-from-the-peak-this-ai-infrastructure-stock-is-finally-getting-really-interesting",
+        "source": "worldnews",
+        "full_text": null
+      },
+      "position": "CENTER"
+    },
     {
       "house": "High House Life",
       "title": "The Magi",
@@ -28,7 +57,7 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "CENTER"
+      "position": "ASCENDING"
     },
     {
       "house": "High House Shadow",
@@ -57,36 +86,36 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "ASCENDING"
+      "position": "FOUNDATION"
     },
     {
-      "house": "High House War",
-      "title": "The Army",
-      "reversed": true,
-      "confidence": 0.421,
+      "house": "High House Chains",
+      "title": "The Knight",
+      "reversed": false,
+      "confidence": 0.409,
       "scores": {
-        "High House War": 0.421,
-        "High House Coin": 0.221,
-        "High House Shadow": 0.37,
-        "High House Life": 0.085,
-        "High House Iron": 0.047,
-        "High House Words": 0.342,
-        "High House Chains": 0.268
+        "High House War": 0.145,
+        "High House Coin": 0.23,
+        "High House Shadow": 0.057,
+        "High House Life": 0.075,
+        "High House Iron": -0.037,
+        "High House Words": 0.282,
+        "High House Chains": 0.409
       },
       "reversal": {
-        "reversed": true,
-        "confidence": 0.55,
+        "reversed": false,
+        "confidence": 0.0,
         "matched_signals": [],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 1.0
+        "sentiment": "POSITIVE",
+        "sentiment_score": 0.999
       },
       "article": {
-        "title": "Trump\u2019s Latest Illegal and Undisciplined Military Attack",
-        "url": "https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html",
-        "source": "nyt",
+        "title": "From Iran to Cuba, the case for a sovereign world",
+        "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/30/from-iran-to-cuba-the-case-for-a-sovereign-world",
+        "source": "worldnews",
         "full_text": null
       },
-      "position": "FOUNDATION"
+      "position": "WILD"
     },
     {
       "house": "High House Words",
@@ -118,47 +147,47 @@
       "position": "WANING"
     },
     {
-      "house": "High House Iron",
-      "title": "The Merchant",
+      "house": "High House War",
+      "title": "The Army",
       "reversed": true,
-      "confidence": 0.374,
+      "confidence": 0.336,
       "scores": {
-        "High House War": 0.098,
-        "High House Coin": 0.357,
-        "High House Shadow": 0.218,
-        "High House Life": 0.079,
-        "High House Iron": 0.374,
-        "High House Words": 0.184,
-        "High House Chains": 0.24
+        "High House War": 0.336,
+        "High House Coin": 0.196,
+        "High House Shadow": 0.264,
+        "High House Life": 0.083,
+        "High House Iron": 0.311,
+        "High House Words": 0.252,
+        "High House Chains": 0.239
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.549,
+        "confidence": 0.537,
         "matched_signals": [],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.998
+        "sentiment_score": 0.976
       },
       "article": {
-        "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-        "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+        "title": "Iranian Drones and U.S. Politics Test the Gulf\u2019s A.I. Ambitions",
+        "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
         "source": "nyt",
         "full_text": null
       },
       "position": "WILD"
     },
     {
-      "house": "High House Chains",
-      "title": "The Knight",
+      "house": "High House Coin",
+      "title": "The King",
       "reversed": true,
-      "confidence": 0.323,
+      "confidence": 0.296,
       "scores": {
-        "High House War": 0.268,
-        "High House Coin": 0.193,
-        "High House Shadow": 0.244,
-        "High House Life": 0.146,
-        "High House Iron": 0.127,
-        "High House Words": 0.233,
-        "High House Chains": 0.323
+        "High House War": 0.035,
+        "High House Coin": 0.296,
+        "High House Shadow": 0.241,
+        "High House Life": 0.131,
+        "High House Iron": 0.199,
+        "High House Words": 0.091,
+        "High House Chains": 0.179
       },
       "reversal": {
         "reversed": true,
@@ -168,44 +197,26 @@
         "sentiment_score": 0.987
       },
       "article": {
-        "title": "U.N. Fails to Regulate Lethal Autonomous Weapons, but Plans to Try Again",
-        "url": "https://www.nytimes.com/2026/11/21/world/europe/un-lethal-autonomous-weapons.html",
-        "source": "nyt",
-        "full_text": null
-      },
-      "position": "WILD"
-    },
-    {
-      "house": "High House Coin",
-      "title": "The King",
-      "reversed": false,
-      "confidence": 0.322,
-      "scores": {
-        "High House War": 0.121,
-        "High House Coin": 0.322,
-        "High House Shadow": 0.156,
-        "High House Life": 0.032,
-        "High House Iron": 0.113,
-        "High House Words": 0.123,
-        "High House Chains": 0.266
-      },
-      "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
-        "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.881
-      },
-      "article": {
-        "title": "Morning Agenda: A Tale of Two Silicon Valleys",
-        "url": "https://news.blogs.nytimes.com/2016/05/18/morning-agenda-a-tale-of-two-silicon-valleys/",
+        "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+        "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
         "source": "nyt",
         "full_text": null
       },
       "position": "EMERGING"
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "house_a": "High House Shadow",
+      "house_b": "High House Chains",
+      "actor_a": "CHINA",
+      "actor_b": "IRAN",
+      "relationship": "opposed",
+      "goldstein_avg": -3.387,
+      "confidence": 0.55,
+      "source": "gdelt_tone"
+    }
+  ],
   "house_trends": {
     "High House Words": {
       "trend": "falling",
