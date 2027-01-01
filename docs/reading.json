@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "cards": [
     {
-      "house": "High House Shadow",
-      "title": "The Knight",
-      "reversed": false,
-      "confidence": 0.537,
+      "house": "High House Iron",
+      "title": "The Merchant",
+      "reversed": true,
+      "confidence": 0.503,
       "scores": {
-        "High House War": 0.289,
-        "High House Coin": 0.165,
-        "High House Shadow": 0.537,
-        "High House Life": 0.091,
-        "High House Iron": 0.006,
-        "High House Words": 0.357,
-        "High House Chains": 0.172
+        "High House War": 0.046,
+        "High House Coin": 0.029,
+        "High House Shadow": 0.163,
+        "High House Life": 0.137,
+        "High House Iron": 0.503,
+        "High House Words": 0.02,
+        "High House Chains": -0.011
       },
       "reversal": {
-        "reversed": false,
-        "confidence": 0.0,
+        "reversed": true,
+        "confidence": 0.549,
         "matched_signals": [],
-        "sentiment": "POSITIVE",
-        "sentiment_score": 0.991
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.999
       },
       "article": {
-        "title": "Resurfaced report exposes Cuba decades - long US espionage , links to terror and guerrilla warfare",
-        "url": "https://www.aol.com/articles/resurfaced-report-exposes-cubas-decades-090027000.html",
-        "source": "gdelt_doc",
+        "title": "Four people, 60 days: Could this new AI model challenge the tech giants?",
+        "url": "https://www.euronews.com/2027/01/01/four-people-60-days-could-this-new-ai-model-challenge-the-tech-giants",
+        "source": "worldnews",
         "full_text": null
       },
       "position": "CENTER"
@@ -57,36 +57,67 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "FOUNDATION"
+      "position": "ASCENDING"
     },
     {
-      "house": "High House Iron",
-      "title": "The Merchant",
+      "house": "High House Coin",
+      "title": "The King",
       "reversed": true,
-      "confidence": 0.441,
+      "confidence": 0.443,
       "scores": {
-        "High House War": 0.121,
-        "High House Coin": 0.147,
-        "High House Shadow": 0.27,
-        "High House Life": 0.279,
-        "High House Iron": 0.441,
-        "High House Words": 0.126,
-        "High House Chains": 0.111
+        "High House War": 0.061,
+        "High House Coin": 0.443,
+        "High House Shadow": 0.277,
+        "High House Life": -0.016,
+        "High House Iron": 0.102,
+        "High House Words": 0.16,
+        "High House Chains": 0.229
       },
       "reversal": {
         "reversed": true,
-        "confidence": 0.544,
-        "matched_signals": [],
+        "confidence": 0.7,
+        "matched_signals": [
+          "seizure"
+        ],
         "sentiment": "NEGATIVE",
-        "sentiment_score": 0.988
+        "sentiment_score": 0.597
       },
       "article": {
-        "title": "Microsoft AI boss warns of \u2018greatest challenge our species has faced\u2019",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/microsoft-ai-boss-warns-of-greatest-challenge-our-species-has-faced",
+        "title": "\"Dear IRGC Thieves, we're never going to stop\": US Treasury Secy Bessent on $475 million Iran crypto seizure",
+        "url": "https://www.sierraleonenews.net/news/279536420/dear-irgc-thieves-were-never-going-to-stop-us-treasury-secy-bessent-on-475-million-iran-crypto-seizure",
         "source": "worldnews",
         "full_text": null
       },
       "position": "WILD"
+    },
+    {
+      "house": "High House Shadow",
+      "title": "The Knight",
+      "reversed": true,
+      "confidence": 0.426,
+      "scores": {
+        "High House War": 0.146,
+        "High House Coin": 0.215,
+        "High House Shadow": 0.426,
+        "High House Life": 0.073,
+        "High House Iron": 0.229,
+        "High House Words": 0.188,
+        "High House Chains": 0.205
+      },
+      "reversal": {
+        "reversed": true,
+        "confidence": 0.543,
+        "matched_signals": [],
+        "sentiment": "NEGATIVE",
+        "sentiment_score": 0.986
+      },
+      "article": {
+        "title": "Spies, Front Companies and Smugglers: China\u2019s Hunt for Taiwan\u2019s Chips",
+        "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+        "source": "nyt",
+        "full_text": null
+      },
+      "position": "FOUNDATION"
     },
     {
       "house": "High House Chains",
@@ -115,7 +146,7 @@
         "source": "worldnews",
         "full_text": null
       },
-      "position": "ASCENDING"
+      "position": "WILD"
     },
     {
       "house": "High House Words",
@@ -144,38 +175,7 @@
         "source": "worldnews",
         "full_text": null
       },
-      "position": "WILD"
-    },
-    {
-      "house": "High House Coin",
-      "title": "The King",
-      "reversed": true,
-      "confidence": 0.339,
-      "scores": {
-        "High House War": 0.084,
-        "High House Coin": 0.339,
-        "High House Shadow": 0.193,
-        "High House Life": 0.019,
-        "High House Iron": 0.097,
-        "High House Words": 0.127,
-        "High House Chains": 0.187
-      },
-      "reversal": {
-        "reversed": true,
-        "confidence": 0.7,
-        "matched_signals": [
-          "sanction"
-        ],
-        "sentiment": "NEGATIVE",
-        "sentiment_score": 0.991
-      },
-      "article": {
-        "title": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
-        "url": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-        "source": "worldnews",
-        "full_text": null
-      },
-      "position": "EMERGING"
+      "position": "WANING"
     },
     {
       "house": "High House War",
@@ -204,45 +204,45 @@
         "source": "nyt",
         "full_text": null
       },
-      "position": "WANING"
+      "position": "EMERGING"
     }
   ],
   "relationships": [
     {
-      "house_a": "High House Shadow",
+      "house_a": "High House Coin",
+      "house_b": "High House Shadow",
+      "actor_a": "IRAN",
+      "actor_b": "CHINA",
+      "relationship": "opposed",
+      "goldstein_avg": -3.096,
+      "confidence": 0.82,
+      "source": "gdelt_tone"
+    },
+    {
+      "house_a": "High House Coin",
       "house_b": "High House Chains",
-      "actor_a": "CUBA",
+      "actor_a": "IRAN",
       "actor_b": "IRAN",
       "relationship": "opposed",
-      "goldstein_avg": -4.119,
-      "confidence": 0.68,
-      "source": "gdelt_tone"
-    },
-    {
-      "house_a": "High House Shadow",
-      "house_b": "High House Coin",
-      "actor_a": "CUBA",
-      "actor_b": "CUBA",
-      "relationship": "opposed",
-      "goldstein_avg": -3.596,
-      "confidence": 0.68,
-      "source": "gdelt_tone"
-    },
-    {
-      "house_a": "High House Chains",
-      "house_b": "High House Coin",
-      "actor_a": "IRAN",
-      "actor_b": "CUBA",
-      "relationship": "opposed",
-      "goldstein_avg": -4.119,
-      "confidence": 0.68,
+      "goldstein_avg": -3.473,
+      "confidence": 0.82,
       "source": "gdelt_tone"
     }
   ],
   "house_trends": {
     "High House Coin": {
       "trend": "stable",
-      "trend_ratio": 1.068,
+      "trend_ratio": 1.023,
+      "source": "gdelt_volume"
+    },
+    "High House Words": {
+      "trend": "falling",
+      "trend_ratio": 0.287,
+      "source": "gdelt_volume"
+    },
+    "High House War": {
+      "trend": "rising",
+      "trend_ratio": 1.337,
       "source": "gdelt_volume"
     }
   }
